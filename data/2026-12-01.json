@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-01",
+  "time": "09:33",
+  "fx": {
+    "mxn_cny": 0.3406,
+    "mxn_usd": 0.05078,
+    "cny_usd": 0.149099,
+    "cny_cnh": 0.999307,
+    "cny_hkd": 1.174543,
+    "cny_eur": 0.137764,
+    "cny_gbp": 0.115003,
+    "cny_jpy": 23.955383,
+    "cny_cad": 0.214115,
+    "cny_aud": 0.226933,
+    "source": "open.er-api.com"
+  },
+  "platform": [
+    {
+      "title": "Korea Ends Foreign-Platform Enforcement Gap: Temu and AliExpress Must Name Local Agents - Tech Times",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNVBHZWF6YnYxYzJWcTA0bWpfZ0x1dGpoR2ZjZmd2UDVsRDZzNTBmSjJBM1FyMjh2dEVjQjRCaFpCTUoxTm1mUXlnamQ0YXdQamwtTVBpdDlveHJDZktKWHZXM0hFaXRJNzIwUVZzdzlfUHF5bWdtdF9PZ08xVVZnbkxzNWs1ckZaemE1N0x3a3pRTHQ5VHBvWGo2QVc5MTVkMlJiMElhVlQyY0F4WE9nS1V1Mi1hcjRpendKSWNMQ0xBWnZxUnhFcDlwWFBEd1NaNmZV?oc=5",
+      "date": "2026-12-01",
+      "type": "news"
+    },
+    {
+      "title": "How to set up your AliExpress dropshipping business in Australia [2026] - WorldFirst",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYWx1QkNRMWpuLXB5S3pDemlEcXktemViVVBzWG9TU2RYY3lmRzhEbTJqbHptdGVGVG5JVEI4Wm5mRG1zR2FOVVI5bjVWbTB6Y21oekg1a2RmUGttWi1qaHBlSHZfUUx3cW5NNjhUcGhqbzVaMnN4UWo1UUg5VnU3cUM3RmpZQXIxN1lpZGNISFpvNFRSVFA2RQ?oc=5",
+      "date": "2026-12-01",
+      "type": "news"
+    }
+  ],
+  "macro": [
+    {
+      "title": "Global Economics Intelligence executive summary (October 2026) - McKinsey &amp; Company",
+      "source": "墨西哥宏观"
+    },
+    {
+      "title": "Mexico Unexpectedly Cuts Key Rate to 6.25% for ‘Extended Period’ - Bloomberg.com",
+      "source": "Banxico利率"
+    },
+    {
+      "title": "U.S. Enlists Mexico in Trade Enforcement Crackdown - Sandler, Travis &amp; Rosenberg, P.A.",
+      "source": "墨西哥海关"
+    }
+  ],
+  "competitor": [
+    {
+      "title": "‘Temu matches Amazon in cross-border sales’ - Ecommerce News - Europe",
+      "source": "Temu墨西哥"
+    },
+    {
+      "title": "REPEAT Sea's Shopee to enter Mexico online market with app launch - Reuters",
+      "source": "Shopee墨西哥"
+    },
+    {
+      "title": "Beyond Silos: Omnichannel Integration, Financial Inclusion - Mexico Business News",
+      "source": "速卖通墨西哥"
+    }
+  ],
+  "outlook": [
+    {
+      "title": "USD/MXN Forecast: Mexican Peso Weakness Persists as Year-End Approaches - FOREX.com",
+      "source": "汇率展望",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZUhLSTZhdDJoSUdTcnNpOTFXUmdjSDA3b3pRU28yNHNYZXpsVzk4cHIwUUwtek5ybFNmd2U2WENTYTZGWTE1clFudTNrNnU4eTVpWEtHOHBKYmZISDhvVmIzbkVMc1g0VEpmOHVISGNpS2cxSjBqZUZUYTAzbzdOTDk4SDkzU2UxWFgyRmVFaFlzWkVvYWpyVFB5TUlraUNPZnlhTnVlRThBZ19CRWk4RFhvMzdBWUJw?oc=5"
+    },
+    {
+      "title": "Mexico Unexpectedly Cuts Key Rate to 6.25% for ‘Extended Period’ - Bloomberg.com",
+      "source": "Banxico利率",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcEdSZlFKakZaX0MxMHBGeXlES2daQ1FiS1UzWTU0eW9kQ1BBdFhIb083Z0JNXzhscjZoMlI1ZkszVUgxNENVdm9HZUZFSDB3OE1xY1hRR3hpRERtaDhMcjdWazhDWGR4UEV4WnBTY0M1TFd4TlRtM05ZYk9seTNRejFVcDlRTE5xR3Q0b0dWNVNycHMtREpVTGV0V1E3NktaZWtvTWpZbktzTjRlRXB6dVY5cXc?oc=5"
+    },
+    {
+      "title": "Higher Oil Prices Let Mexico Pull Back Billions in Pemex Support - Crude Oil Prices Today | OilPrice.com",
+      "source": "油价",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa2FJZTdkM0c4dnlLaGJyMm5uVkRNZmlhcm81WU44Y2pRMjRVRGF3R19LTzBPRndrdHN2MjZiQ3V2ZzY4YVllYVRrLW93MFJoemk3ZFV0Unl1aFIwbWs4TXRhbXJlcE5SalFiaHp3U1QydWpyRnp5U0xscGFzYklVM0NqVW1JXzQtYXMzM042MlgyblFhekljRkNEbjdCdDJYcVdiVWdUVHBZWEhLMnNNc1Zn0gG3AUFVX3lxTE0tY2hMbXg0aEt2SUoteUlUb0JGVFBTWGkzTm1wQ0lMckxxbnk5YlItbERkbzdrZXV0N0pvYW4wYlUxTGN2T2hNb0pLbnd6Q24xM01TdTNSOWxSM1EtVkMzd2IwdUxNYXlIWnhjTGhTM3MyZEJBOG1EdVJkX1hlVDFrSWJPc1dad2xFQmNOZmxJRVpDM1daWnRkSVZSLUh0S1QxN19GZWxmOVo4dFliNVFTNmpSOEJDSQ?oc=5"
+    },
+    {
+      "title": "USMCA Origin Rules and Tariffs Reshape Auto Landed Costs - Mexico Business News",
+      "source": "美墨贸易",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVHgybzA0bmJheHBENGFrcU1Yd1VucjllQjAxNlJIdVJsWVlVZkVNc0NueUF1aUNEZlIwdXNoOWZMRkRRdWpaN0dSYkRpNXdSU2QxY2xySWdrb3JrTUY1VkFlcmd6MjB5c2QxeWd2ODNkbzdCTzJVeWxHdk1uZDlfMlVVS1dGTVpKOTlVRE5DQjM0ajRrR0JJSG5DaHJaVGVkeWc?oc=5"
+    },
+    {
+      "title": "US Dollar Technical Outlook: DXY Hits 2026 High—Major Trend Resistance Puts Rally to the Test - StoneX",
+      "source": "美元指数",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRGVYWmExNnltN2M5bW9OVXM0cXl4RFAxVWlkYVFfZGFsQTZ4ckx1MEd3SDFvUnFTVERxMjU5MlluVlREQ0xSaFd3eGp2b24tQ1BSVGtzNkQyYkl0cTMzcHZFaWF3MGFKY05mdjgtYVp5cV9VZWVGS3F6ZjRqd1BEUTdXNlFEamZRQmozeXdQdWEta19FQWRneGo4S182XzNrN0taSTlDcEk1YzZqRExNY3RJUzJkTXY0QW9KQ1JXUWE1d3R5UGlKaHJ3ZFZEbWYxR1lFcEVGSQ?oc=5"
+    }
+  ],
+  "source": "open.er-api.com"
+}

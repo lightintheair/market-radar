@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-02",
+  "time": "09:33",
+  "fx": {
+    "mxn_cny": 0.33788,
+    "mxn_usd": 0.05077,
+    "data_date": "2026-11-30",
+    "cny_cnh": 1.000195,
+    "cny_hkd": 1.176146,
+    "cny_usd": 0.15005,
+    "cny_eur": 0.138157,
+    "cny_gbp": 0.115256,
+    "cny_jpy": 24.017961,
+    "cny_cad": 0.214101,
+    "cny_aud": 0.226337,
+    "source": "fawazahmed0/cdn@latest"
+  },
+  "platform": [
+    {
+      "title": "Korea Ends Foreign-Platform Enforcement Gap: Temu and AliExpress Must Name Local Agents - Tech Times",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNVBHZWF6YnYxYzJWcTA0bWpfZ0x1dGpoR2ZjZmd2UDVsRDZzNTBmSjJBM1FyMjh2dEVjQjRCaFpCTUoxTm1mUXlnamQ0YXdQamwtTVBpdDlveHJDZktKWHZXM0hFaXRJNzIwUVZzdzlfUHF5bWdtdF9PZ08xVVZnbkxzNWs1ckZaemE1N0x3a3pRTHQ5VHBvWGo2QVc5MTVkMlJiMElhVlQyY0F4WE9nS1V1Mi1hcjRpendKSWNMQ0xBWnZxUnhFcDlwWFBEd1NaNmZV?oc=5",
+      "date": "2026-12-02",
+      "type": "news"
+    },
+    {
+      "title": "China's global e-commerce push stalls as Iran war lifts costs, dampens demand - Reuters",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMVVScGhlUWlOQl9KZk9nY2dHdV96RG9VWFVPSW9jaU80R3ZxQnlXTV84OVNldmtSQWpIZEFaNGhvYzljWVB1ajdWV01ueWVEY2JyaURkNnVxc0RBQl9NN2c5X2o1RWlGdzhiS1o2VVNnSzJ3a0lLYjQ3clRySG9pczJLLWg5WnFzOFZNbld1ZGZHYkFmNUFYVE9RazZxVTZXaDJrMU9aeDdxTUJqeXpKb1RVS01pdkI2OXM3NkcyNzNNZlJDU09aVkt2ai1UMTkxa3pWLQ?oc=5",
+      "date": "2026-12-02",
+      "type": "news"
+    }
+  ],
+  "macro": [
+    {
+      "title": "Our economic outlook for Mexico - Vanguard Research",
+      "source": "墨西哥宏观"
+    },
+    {
+      "title": "EXCLUSIVE: Bank of Mexico rate cuts sends wrong message, says deputy governor Heath - Reuters",
+      "source": "Banxico利率"
+    },
+    {
+      "title": "U.S. Enlists Mexico in Trade Enforcement Crackdown - Sandler, Travis &amp; Rosenberg, P.A.",
+      "source": "墨西哥海关"
+    }
+  ],
+  "competitor": [
+    {
+      "title": "‘Temu matches Amazon in cross-border sales’ - Ecommerce News - Europe",
+      "source": "Temu墨西哥"
+    },
+    {
+      "title": "Sea's Shopee to enter Mexico online market with app launch - Reuters",
+      "source": "Shopee墨西哥"
+    },
+    {
+      "title": "Beyond Silos: Omnichannel Integration, Financial Inclusion - Mexico Business News",
+      "source": "速卖通墨西哥"
+    }
+  ],
+  "outlook": [
+    {
+      "title": "USD/MXN Forecast: Is Super Peso Making a Comeback? - StoneX",
+      "source": "汇率展望",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONzNOaW55Y1lSbWxHUlB3eHlDMWpYZzZqMnFiNTRUS182WkZ1eXZZazhQLVVyc1gyVm9lRVMzcHpCZ1VDSTlsNnhHVWhBNlNac3lUVnlSM01pTlJseHd1OS1uZnR6WTZ2SkhHUUdNYkctV1gzcjY0UE40UFpiQmpDcHZucDJpM1g1T2lkUjh0QkdxUmFOeEc3NllXNThoNENQR1JTU0lHd0FaVTQ?oc=5"
+    },
+    {
+      "title": "Bank of Mexico holds interest rate, drops signal of prolonged pause - Reuters",
+      "source": "Banxico利率",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT2JLVnpidGx0bUEtYWZtMHFpOUJxNTBnaGxxaDdlSXQtNXNKSVpwLW5FN2lGeG9BaDVDaTZhc0k1b0I3X0NObUNQVnlxQk54MEtUd1BPeVcwRzAxU0YtZU9ZMDI2R2ozZjlTYW5RbTgwQWptRUlKd3RrdFdza2dFbHNGR3VNbUVlUlVOVzhmMVpRR09tRmoxTkFlZzFfRklucUNOZTVaZVplSXc?oc=5"
+    },
+    {
+      "title": "Higher Oil Prices Let Mexico Pull Back Billions in Pemex Support - Yahoo Finance",
+      "source": "油价",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdFhtUU5VbDYtZkx6NUw2Nm02YmhncGNoUHZDU29RM0VmcVlaYVVlUXpHNHlzdnNDem9zcURTTUItMFlUWk1MQW4wSmM1UHdUNWpleGVWdlJfUkJqSzE3V25LNzREeGVvMXFQcXFrWjQ5U0xCSm5KOXVGS0YyNXgzMXh6MmxFVG9SamhGXzl3?oc=5"
+    },
+    {
+      "title": "U.S. auto tariff bill on pace to exceed $100 billion in 2026 as USMCA uncertainty lingers - Car Dealership Guy News",
+      "source": "美墨贸易",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdEpUSENvZVpIQWtzaGR2OU5tdWRQRmwtOU93MTVtaFBUZVZ2djJGc2tVU25ZZ1N5WV95bko3bGFVM2FvdGU3STcwQVdIQm9BT2JmTklMSVJPRUd6c1FxTFFvaTBCRmVhUE5JQ0E0NEZ3Umo0RHZ6N29CVkZvLXpHNE91cXhGMW1oWDdDOWc3S3h2Q1NtSFR1bk1qVGNhT3RUWXZ0cjdKaFcyZWZ5eEZXS25kOFpaVW9FWFdGZg?oc=5"
+    },
+    {
+      "title": "US Dollar Technical Outlook: DXY Hits 2026 High—Major Trend Resistance Puts Rally to the Test - StoneX",
+      "source": "美元指数",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRGVYWmExNnltN2M5bW9OVXM0cXl4RFAxVWlkYVFfZGFsQTZ4ckx1MEd3SDFvUnFTVERxMjU5MlluVlREQ0xSaFd3eGp2b24tQ1BSVGtzNkQyYkl0cTMzcHZFaWF3MGFKY05mdjgtYVp5cV9VZWVGS3F6ZjRqd1BEUTdXNlFEamZRQmozeXdQdWEta19FQWRneGo4S182XzNrN0taSTlDcEk1YzZqRExNY3RJUzJkTXY0QW9KQ1JXUWE1d3R5UGlKaHJ3ZFZEbWYxR1lFcEVGSQ?oc=5"
+    }
+  ],
+  "source": "fawazahmed0/cdn@latest"
+}

@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-05",
+  "time": "09:34",
+  "fx": {
+    "mxn_cny": 0.33778,
+    "mxn_usd": 0.05071,
+    "data_date": "2026-12-04",
+    "cny_cnh": 0.999954,
+    "cny_hkd": 1.176206,
+    "cny_usd": 0.150137,
+    "cny_eur": 0.138883,
+    "cny_gbp": 0.11582,
+    "cny_jpy": 24.155991,
+    "cny_cad": 0.214297,
+    "cny_aud": 0.226842,
+    "source": "fawazahmed0/cdn@latest"
+  },
+  "platform": [
+    {
+      "title": "AliExpress Commission & Fee Structure",
+      "source": "AliExpress Help",
+      "url": "https://sell.aliexpress.com/en/help/alibaba-help-details.html?spm=a2700.seller_en_help_v2.0.0.3e4438e2lR7Tic&articleId=91105",
+      "type": "policy"
+    },
+    {
+      "title": "AliExpress Seller Shipping & Logistics Policy",
+      "source": "AliExpress Help",
+      "url": "https://sell.aliexpress.com/en/help/alibaba-help-details.html?articleId=91302",
+      "type": "policy"
+    },
+    {
+      "title": "AliExpress Return & Refund Policy for Sellers",
+      "source": "AliExpress Help",
+      "url": "https://sell.aliexpress.com/en/help/alibaba-help-details.html?articleId=91306",
+      "type": "policy"
+    }
+  ],
+  "macro": [
+    {
+      "title": "Our economic outlook for Mexico - Vanguard Research",
+      "source": "墨西哥宏观"
+    },
+    {
+      "title": "Bank of Mexico holds interest rate, drops signal of prolonged pause - Reuters",
+      "source": "Banxico利率"
+    }
+  ],
+  "competitor": [
+    {
+      "title": "‘Temu matches Amazon in cross-border sales’ - Ecommerce News - Europe",
+      "source": "Temu墨西哥"
+    },
+    {
+      "title": "Shopee Revenue and Usage Statistics (2026) - Business of Apps",
+      "source": "Shopee墨西哥"
+    },
+    {
+      "title": "How to source wholesale products from AliExpress in South Asia [2027] - WorldFirst",
+      "source": "速卖通墨西哥"
+    }
+  ],
+  "outlook": [
+    {
+      "title": "USD/MXN Forecast: Is Super Peso Making a Comeback? - StoneX",
+      "source": "汇率展望",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONzNOaW55Y1lSbWxHUlB3eHlDMWpYZzZqMnFiNTRUS182WkZ1eXZZazhQLVVyc1gyVm9lRVMzcHpCZ1VDSTlsNnhHVWhBNlNac3lUVnlSM01pTlJseHd1OS1uZnR6WTZ2SkhHUUdNYkctV1gzcjY0UE40UFpiQmpDcHZucDJpM1g1T2lkUjh0QkdxUmFOeEc3NllXNThoNENQR1JTU0lHd0FaVTQ?oc=5"
+    },
+    {
+      "title": "Bank of Mexico holds interest rate, drops signal of prolonged pause - Reuters",
+      "source": "Banxico利率",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT2JLVnpidGx0bUEtYWZtMHFpOUJxNTBnaGxxaDdlSXQtNXNKSVpwLW5FN2lGeG9BaDVDaTZhc0k1b0I3X0NObUNQVnlxQk54MEtUd1BPeVcwRzAxU0YtZU9ZMDI2R2ozZjlTYW5RbTgwQWptRUlKd3RrdFdza2dFbHNGR3VNbUVlUlVOVzhmMVpRR09tRmoxTkFlZzFfRklucUNOZTVaZVplSXc?oc=5"
+    },
+    {
+      "title": "US Dollar Price Forecast: DXY Eyes 105.17 at 21-Month High as EUR/USD, GBP/USD Slide - Yahoo Finance",
+      "source": "美元指数",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMmVaejRsSk5ONHBmeDFFZVRhTUFReWl0WnVnczBLMjRvLXRHVktoc0Q2MXMyampPSC1JczZjb0VRUHFoZ0d3Y25adWhXMjhzdnc3R1o4dlc5d3JmWUd5dDljUFdZdV93bW5rMklfc1JDcnItQzNvN21UbDRFTVVUNElha0JpXy0zdlIzaUpzbXd6TTkzcm1jOXNITWRCdw?oc=5"
+    }
+  ],
+  "source": "fawazahmed0/cdn@latest"
+}

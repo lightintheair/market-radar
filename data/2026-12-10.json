@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-10",
+  "time": "09:33",
+  "fx": {
+    "mxn_cny": 0.33669,
+    "mxn_usd": 0.05044,
+    "data_date": "2026-12-09",
+    "cny_cnh": 1.000335,
+    "cny_hkd": 1.172806,
+    "cny_usd": 0.14982,
+    "cny_eur": 0.137861,
+    "cny_gbp": 0.115029,
+    "cny_jpy": 24.164512,
+    "cny_cad": 0.213587,
+    "cny_aud": 0.227605,
+    "source": "fawazahmed0/cdn@latest"
+  },
+  "platform": [
+    {
+      "title": "EU Hits AliExpress With Record €550M DSA Fine - SupplyChainBrain",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb0VEWEcta0VFZFEya3UxUnNLcmdabFBuTUxNMzg1YVQwNFEwaXhhbjBoenVfMlVWdGlxQncxSU1RNmpLU1dHVzB6a1kzU1lVZ1JKT1hfY3VfQVJTQ2JvUkFES0dqU1JWdFo2SmxCYm5jUS1mZUFwWXZhUHduZ0RQb01ZM3FpQVlmTmllblNMRy1fZXZIV1JUOXcySHZyTWlDRkMyOUpoNWNpVkRMQkc4dVNZNE5CbFYtUXRwVjI3cjY4TF9EcXNGeW9pNkxTUW9idmE4?oc=5",
+      "date": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "title": "Korea Ends Foreign-Platform Enforcement Gap: Temu and AliExpress Must Name Local Agents - Tech Times",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNVBHZWF6YnYxYzJWcTA0bWpfZ0x1dGpoR2ZjZmd2UDVsRDZzNTBmSjJBM1FyMjh2dEVjQjRCaFpCTUoxTm1mUXlnamQ0YXdQamwtTVBpdDlveHJDZktKWHZXM0hFaXRJNzIwUVZzdzlfUHF5bWdtdF9PZ08xVVZnbkxzNWs1ckZaemE1N0x3a3pRTHQ5VHBvWGo2QVc5MTVkMlJiMElhVlQyY0F4WE9nS1V1Mi1hcjRpendKSWNMQ0xBWnZxUnhFcDlwWFBEd1NaNmZV?oc=5",
+      "date": "2026-12-10",
+      "type": "news"
+    }
+  ],
+  "macro": [
+    {
+      "title": "Our economic outlook for Mexico - Vanguard Research",
+      "source": "墨西哥宏观"
+    },
+    {
+      "title": "Bank of Mexico holds interest rate, drops signal of prolonged pause - Reuters",
+      "source": "Banxico利率"
+    },
+    {
+      "title": "U.S. Enlists Mexico in Trade Enforcement Crackdown - Sandler, Travis &amp; Rosenberg, P.A.",
+      "source": "墨西哥海关"
+    }
+  ],
+  "competitor": [
+    {
+      "title": "How Temu, Shein, and TikTok Shop Are Rewriting Mexican Retail - Mexico Business News",
+      "source": "Temu墨西哥"
+    },
+    {
+      "title": "Shopee Revenue and Usage Statistics (2026) - Business of Apps",
+      "source": "Shopee墨西哥"
+    },
+    {
+      "title": "Beyond Silos: Omnichannel Integration, Financial Inclusion - Mexico Business News",
+      "source": "速卖通墨西哥"
+    }
+  ],
+  "outlook": [
+    {
+      "title": "USD/MXN Forecast: Peso Struggles to Recover Despite Mexico's Inflation Data - StoneX",
+      "source": "汇率展望",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM2p5WktxVUpvY1JPckVLdFYycXUtUjFlMHpJZ0ttMEk2d2pHVEpFTjJ6Mklqb3VtdTdET2xxWXJqaWxDNGFQWTRsd0tOUEhSaTJXT2pmVjRJVGtTcC1IOHdJcDFMVDlWVUphZUw0WjdtSk0xM09BeVlsY1pLWVVxVmFMWEhTcXhMMkZ1ZVFkNHVZa3IwQmtibnk0bGZ1S2FXZ01wZXhCM2pEUjdMSmtJWlYzS0tHTGlRTU5XZE5wRjlRcEtkQmFCc2RsY0hPQQ?oc=5"
+    },
+    {
+      "title": "Mexico's headline inflation accelerates again in November, risks persist - Reuters",
+      "source": "Banxico利率",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2NOODB2YlRjdFJKSG02Ymwya1BvdjVnZXJOSDcxcWMtRmJEcWFDVW9QQk9pNk5tZ2ZLQmFUOFJDZURxa21jRXIzZml4cl81TGRaM2ZPUG5vendQZkJxUHg1UURZQklka2hmQkRDSUxuMlFrUkVxQVFmUms0UGhJUERVQ2J6RktxVWdHUS13ZXVTMnBmUGl3eVRvcl9JVUhoSExRWTdLUQ?oc=5"
+    },
+    {
+      "title": "Higher Oil Prices Let Mexico Pull Back Billions in Pemex Support - Yahoo Finance",
+      "source": "油价",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdFhtUU5VbDYtZkx6NUw2Nm02YmhncGNoUHZDU29RM0VmcVlaYVVlUXpHNHlzdnNDem9zcURTTUItMFlUWk1MQW4wSmM1UHdUNWpleGVWdlJfUkJqSzE3V25LNzREeGVvMXFQcXFrWjQ5U0xCSm5KOXVGS0YyNXgzMXh6MmxFVG9SamhGXzl3?oc=5"
+    },
+    {
+      "title": "Think tank proposes steel, auto, tariff deals to end U.S.-Mexico impasse - Automotive News",
+      "source": "美墨贸易",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvUWdhRlp6ZjJ2R2I3b3Bta09YcHFublVXbWNRMHZ3b0J4QXIwYmp1VE01TmNtV0FHZmtuRGlzN3JGVkFQMkh0VlNYMG1Ic1U2eVFzWnJnSlplUkJidW1IYmtBZFdoSnpRQ0RSeXNTZzJ0SlJqdkEw?oc=5"
+    },
+    {
+      "title": "US Dollar Index Price Forecast: Rises to near 105.00 ahead of Fed policy decision - FXStreet",
+      "source": "美元指数",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdE0tYlYzRVM2V2FjcHd1RmJmN2l3dU9KQnUxSE5XRk1kbW1jR3UtTkVEM2lWdlkxa2lDMmtKVnJmRkItOHo0S2llcHNxUE0xZXlncVVycHV1THBxN3ZWTEF0N3lhQm5nRUlFRUgtaUtwamlxRzNTZEJrZnMzVkxhX25WMU5Gcnh6SVZTQlIzcDF2Mmw5QTNYY3B1MG93azlaaTlVVjlMZVRLajg5LS1WLXdYNm5CT3hfSWxVZjQ2MA?oc=5"
+    }
+  ],
+  "source": "fawazahmed0/cdn@latest"
+}

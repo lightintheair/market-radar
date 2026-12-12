@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-12",
+  "time": "09:33",
+  "fx": {
+    "mxn_cny": 0.33549,
+    "mxn_usd": 0.05021,
+    "data_date": "2026-12-11",
+    "cny_cnh": 1.000343,
+    "cny_hkd": 1.173578,
+    "cny_usd": 0.149834,
+    "cny_eur": 0.138178,
+    "cny_gbp": 0.115213,
+    "cny_jpy": 24.157926,
+    "cny_cad": 0.214598,
+    "cny_aud": 0.227941,
+    "source": "fawazahmed0/cdn@latest"
+  },
+  "platform": [
+    {
+      "title": "EU Hits AliExpress With Record €550M DSA Fine - SupplyChainBrain",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb0VEWEcta0VFZFEya3UxUnNLcmdabFBuTUxNMzg1YVQwNFEwaXhhbjBoenVfMlVWdGlxQncxSU1RNmpLU1dHVzB6a1kzU1lVZ1JKT1hfY3VfQVJTQ2JvUkFES0dqU1JWdFo2SmxCYm5jUS1mZUFwWXZhUHduZ0RQb01ZM3FpQVlmTmllblNMRy1fZXZIV1JUOXcySHZyTWlDRkMyOUpoNWNpVkRMQkc4dVNZNE5CbFYtUXRwVjI3cjY4TF9EcXNGeW9pNkxTUW9idmE4?oc=5",
+      "date": "2026-12-12",
+      "type": "news"
+    },
+    {
+      "title": "Korea Ends Foreign-Platform Enforcement Gap: Temu and AliExpress Must Name Local Agents - Tech Times",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNVBHZWF6YnYxYzJWcTA0bWpfZ0x1dGpoR2ZjZmd2UDVsRDZzNTBmSjJBM1FyMjh2dEVjQjRCaFpCTUoxTm1mUXlnamQ0YXdQamwtTVBpdDlveHJDZktKWHZXM0hFaXRJNzIwUVZzdzlfUHF5bWdtdF9PZ08xVVZnbkxzNWs1ckZaemE1N0x3a3pRTHQ5VHBvWGo2QVc5MTVkMlJiMElhVlQyY0F4WE9nS1V1Mi1hcjRpendKSWNMQ0xBWnZxUnhFcDlwWFBEd1NaNmZV?oc=5",
+      "date": "2026-12-12",
+      "type": "news"
+    }
+  ],
+  "macro": [
+    {
+      "title": "Our economic outlook for Mexico - Vanguard Research",
+      "source": "墨西哥宏观"
+    },
+    {
+      "title": "Bank of Mexico holds interest rate, drops signal of prolonged pause - Reuters",
+      "source": "Banxico利率"
+    },
+    {
+      "title": "Geely turns Malaysia’s Proton into a tariff shield against Mexico’s 50% China car duty - CarNewsChina.com",
+      "source": "墨西哥海关"
+    }
+  ],
+  "competitor": [
+    {
+      "title": "Cross-Border D2C, Temu-Shein Pivot, Suburbia: Week in E-Commerce - Mexico Business News",
+      "source": "Temu墨西哥"
+    },
+    {
+      "title": "Shopee Revenue and Usage Statistics (2026) - Business of Apps",
+      "source": "Shopee墨西哥"
+    },
+    {
+      "title": "Beyond Silos: Omnichannel Integration, Financial Inclusion - Mexico Business News",
+      "source": "速卖通墨西哥"
+    }
+  ],
+  "outlook": [
+    {
+      "title": "USD/MXN Forecast: Peso Struggles to Recover Despite Mexico's Inflation Data - StoneX",
+      "source": "汇率展望",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM2p5WktxVUpvY1JPckVLdFYycXUtUjFlMHpJZ0ttMEk2d2pHVEpFTjJ6Mklqb3VtdTdET2xxWXJqaWxDNGFQWTRsd0tOUEhSaTJXT2pmVjRJVGtTcC1IOHdJcDFMVDlWVUphZUw0WjdtSk0xM09BeVlsY1pLWVVxVmFMWEhTcXhMMkZ1ZVFkNHVZa3IwQmtibnk0bGZ1S2FXZ01wZXhCM2pEUjdMSmtJWlYzS0tHTGlRTU5XZE5wRjlRcEtkQmFCc2RsY0hPQQ?oc=5"
+    },
+    {
+      "title": "Mexico's headline inflation accelerates again in November, risks persist - Reuters",
+      "source": "Banxico利率",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2NOODB2YlRjdFJKSG02Ymwya1BvdjVnZXJOSDcxcWMtRmJEcWFDVW9QQk9pNk5tZ2ZLQmFUOFJDZURxa21jRXIzZml4cl81TGRaM2ZPUG5vendQZkJxUHg1UURZQklka2hmQkRDSUxuMlFrUkVxQVFmUms0UGhJUERVQ2J6RktxVWdHUS13ZXVTMnBmUGl3eVRvcl9JVUhoSExRWTdLUQ?oc=5"
+    },
+    {
+      "title": "How Pemex Manages to Lose Money in Era of Booming Oil Profits - Bloomberg.com",
+      "source": "油价",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT3dBMmRzdG5JNXNOa0VmYjZSYzhIM0c4djJjN1lTeTFVWFdvaVZPcXZyblhTOEZQcFpuNVZBZVFWcVdGVXI0ZTl2azdCcWFzWGFKUTFzb282eWhLQ24wdXlqQkswRlVYRFVLWkZpbnBnRzV1YUNMT1ZtaVFuQUhQTk5WYnU2ZjlVTmkxUGFzWGZ3WkxwSFJrdWRjX1M3a3RWU2VXbXladlV3VUk0R3lwNGtB?oc=5"
+    },
+    {
+      "title": "‘Skinny deals’ are the path forward for the US–Mexico economic relationship - Atlantic Council",
+      "source": "美墨贸易",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT3NIdlZVU3A4QWFlbUpqTXV5M3NGSFcwMHlUM0ZicVlhem1Pa0g0eU1hVnViUkV3S0UxR3RnOHNJRndVMUNaQ1FJUUVUN0ZPQi1WeE9fc3YxZWVRREVNdG5NdEM1eVpQT0xIWXk4c05MbEc0bGd5Z0NsY0lpNjROZ1ByNFhseG5tMUdETGZSZHZLT2RNaWxHT3dqM0FUaDRiUU0zN3pVR2FSSktuWkJ2cGxZN29JNmV6dExDcmJ6VEhVZGRmeE9GLURaZk5fMzZFMHVyOWhRelA0b0JD?oc=5"
+    },
+    {
+      "title": "US Dollar Price Forecast: DXY Clears 105.43 as EUR/USD, GBP/USD Sit Near One-Year Lows - Yahoo Finance Singapore",
+      "source": "美元指数",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYU4ybENzYUNwVHp2clJCR0NkV0hpWnIwOW54cW55ZENsVDVld2FYUXlpeHJCWE8tVjZwVGFyWS1QVjJtaDlNMWUwOVp3QnM1WGMzYWhrQWRaMVVhUWRmZlpQQ1psS1Bmc0czSGVQZnR1Nkw3VlBPVGxlSDBkU1JWc3U3TQ?oc=5"
+    }
+  ],
+  "source": "fawazahmed0/cdn@latest"
+}

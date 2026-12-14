@@ -1,0 +1,44 @@
+{
+  "week": "2026-W51",
+  "date": "2026-12-14",
+  "platform": [],
+  "macro": [
+    {
+      "title": "Mexico inflation accelerates in early August - Reuters",
+      "source": "墨西哥通胀",
+      "category": "macro"
+    },
+    {
+      "title": "Mexico Unexpectedly Cuts Key Rate to 6.25% for ‘Extended Period’ - Bloomberg",
+      "source": "Banxico利率",
+      "category": "macro"
+    },
+    {
+      "title": "Geely turns Malaysia’s Proton into a tariff shield against Mexico’s 50% China car duty - CarNewsChina.com",
+      "source": "墨西哥海关/关税",
+      "category": "macro"
+    },
+    {
+      "title": "Mexico Central Bank Lifts Growth Outlook in Boost to Sheinbaum - Bloomberg.com",
+      "source": "墨西哥经济",
+      "category": "macro"
+    }
+  ],
+  "competitor": [
+    {
+      "title": "Cross-Border D2C; Temu, Shein, Suburbia Pivot: Week in E-Commerce - Mexico Business News",
+      "source": "Temu墨西哥",
+      "category": "competitor"
+    },
+    {
+      "title": "Shopee Revenue and Usage Statistics (2026) - Business of Apps",
+      "source": "Shopee墨西哥",
+      "category": "competitor"
+    },
+    {
+      "title": "Latin America Ecommerce Market Shares 2026 - eMarketer",
+      "source": "速卖通墨西哥市场",
+      "category": "competitor"
+    }
+  ]
+}

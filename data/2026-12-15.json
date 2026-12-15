@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-15",
+  "time": "09:33",
+  "fx": {
+    "mxn_cny": 0.33619,
+    "mxn_usd": 0.05024,
+    "data_date": "2026-12-14",
+    "cny_cnh": 1.000619,
+    "cny_hkd": 1.170634,
+    "cny_usd": 0.149446,
+    "cny_eur": 0.138939,
+    "cny_gbp": 0.116043,
+    "cny_jpy": 24.192029,
+    "cny_cad": 0.215428,
+    "cny_aud": 0.23042,
+    "source": "fawazahmed0/cdn@latest"
+  },
+  "platform": [
+    {
+      "title": "EU Hits AliExpress With Record €550M DSA Fine - SupplyChainBrain",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb0VEWEcta0VFZFEya3UxUnNLcmdabFBuTUxNMzg1YVQwNFEwaXhhbjBoenVfMlVWdGlxQncxSU1RNmpLU1dHVzB6a1kzU1lVZ1JKT1hfY3VfQVJTQ2JvUkFES0dqU1JWdFo2SmxCYm5jUS1mZUFwWXZhUHduZ0RQb01ZM3FpQVlmTmllblNMRy1fZXZIV1JUOXcySHZyTWlDRkMyOUpoNWNpVkRMQkc4dVNZNE5CbFYtUXRwVjI3cjY4TF9EcXNGeW9pNkxTUW9idmE4?oc=5",
+      "date": "2026-12-15",
+      "type": "news"
+    },
+    {
+      "title": "Korea Ends Foreign-Platform Enforcement Gap: Temu and AliExpress Must Name Local Agents - Tech Times",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNVBHZWF6YnYxYzJWcTA0bWpfZ0x1dGpoR2ZjZmd2UDVsRDZzNTBmSjJBM1FyMjh2dEVjQjRCaFpCTUoxTm1mUXlnamQ0YXdQamwtTVBpdDlveHJDZktKWHZXM0hFaXRJNzIwUVZzdzlfUHF5bWdtdF9PZ08xVVZnbkxzNWs1ckZaemE1N0x3a3pRTHQ5VHBvWGo2QVc5MTVkMlJiMElhVlQyY0F4WE9nS1V1Mi1hcjRpendKSWNMQ0xBWnZxUnhFcDlwWFBEd1NaNmZV?oc=5",
+      "date": "2026-12-15",
+      "type": "news"
+    }
+  ],
+  "macro": [
+    {
+      "title": "Mexican economy gains momentum - Federal Reserve Bank of Dallas",
+      "source": "墨西哥宏观"
+    },
+    {
+      "title": "Bank of Mexico holds interest rate, drops signal of prolonged pause - Reuters",
+      "source": "Banxico利率"
+    },
+    {
+      "title": "Contracts Executed Between Mexican Companies And Foreigners – The New Mexican Customs Requirements - Legal 500",
+      "source": "墨西哥海关"
+    }
+  ],
+  "competitor": [
+    {
+      "title": "Cross-Border D2C; Temu, Shein, Suburbia Pivot: Week in E-Commerce - Mexico Business News",
+      "source": "Temu墨西哥"
+    },
+    {
+      "title": "Shopee Revenue and Usage Statistics (2026) - Business of Apps",
+      "source": "Shopee墨西哥"
+    },
+    {
+      "title": "10 Top Ecommerce Companies List and Guide (2026) - Shopify",
+      "source": "速卖通墨西哥"
+    }
+  ],
+  "outlook": [
+    {
+      "title": "USD/MXN Forecast: Peso Struggles to Recover Despite Mexico's Inflation Data - www.stonex.com",
+      "source": "汇率展望",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM2p5WktxVUpvY1JPckVLdFYycXUtUjFlMHpJZ0ttMEk2d2pHVEpFTjJ6Mklqb3VtdTdET2xxWXJqaWxDNGFQWTRsd0tOUEhSaTJXT2pmVjRJVGtTcC1IOHdJcDFMVDlWVUphZUw0WjdtSk0xM09BeVlsY1pLWVVxVmFMWEhTcXhMMkZ1ZVFkNHVZa3IwQmtibnk0bGZ1S2FXZ01wZXhCM2pEUjdMSmtJWlYzS0tHTGlRTU5XZE5wRjlRcEtkQmFCc2RsY0hPQQ?oc=5"
+    },
+    {
+      "title": "Bank of Mexico holds interest rate, drops signal of prolonged pause - Reuters",
+      "source": "Banxico利率",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT2JLVnpidGx0bUEtYWZtMHFpOUJxNTBnaGxxaDdlSXQtNXNKSVpwLW5FN2lGeG9BaDVDaTZhc0k1b0I3X0NObUNQVnlxQk54MEtUd1BPeVcwRzAxU0YtZU9ZMDI2R2ozZjlTYW5RbTgwQWptRUlKd3RrdFdza2dFbHNGR3VNbUVlUlVOVzhmMVpRR09tRmoxTkFlZzFfRklucUNOZTVaZVplSXc?oc=5"
+    },
+    {
+      "title": "Mexico's Pemex sets January crude oil prices for international buyers - TradingView",
+      "source": "油价",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOGNSTEhSRm1PSVJNbm5ac1U0c3drZk5QOEs2R094WDItRFh4bGF4R0djRUk0QkhfSjRoY1V4NzY3QTZzTFZBR0lOSEdwejhPN25mdWlRWnN5NldybU8yTUZwVlpiVDhQOGplNWlLWUJzeHlKY2xmZjM4Mlh2WTUzNlp4NEpKUWpmSTU3WGxzaDk0eHBRaW9XVmRJQlJmZmxkb2hkY2xLSlEwbjI2Zy0zSW9ERzFjX1RJS1lVSV94cTkzXzhxUjRfVElxMDluZ1dUNTZfdW13?oc=5"
+    },
+    {
+      "title": "Mexico and the US fail to strike a trade deal as G20 summit kicks off, Mexican president says - AP News",
+      "source": "美墨贸易",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlh5XzNsRlJYTGktWDJLOEFDemlSZnNQZFhpaFBVMDl1bnZxbGUwbTVrMG0xZFlvMWZWSkF4akpTbnJWQzlxMFJKTVIxWXphclE1UWt6ZnVEVXVXOHBER1A1VmlQY0l2dTB6WDI5YXdhZWxOWEdLMjZPU3QxSFQyYlhPVEFQbldfR3U0dEZR?oc=5"
+    },
+    {
+      "title": "US Dollar Price Forecast: DXY Holds 105.45 as EUR/USD Waits on ECB, GBP/USD Tests 1.2896 - FXEmpire",
+      "source": "美元指数",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaEUxY2dpX0QtMHBCb1MyRHA4RU5fSXBzazl2OTAxXzZjaXJiUWkxdXdLUzgwcmJQeTNLZ1pDT1lQeGFVOHJLaFVTVVExWVFyeUtHMTZ6b09OdGRpOHZRZ1o4eTktZl9WelNJUXAxOFowcGhUUGFvTXNDeEd1ZVdseWEydmlpVnMwUVFkdW5zNW5ydUUtaUdnWU9TYWpaSGZidGlhU0ZRMHlnWldiel9HVlBnSmZURW5EQTYweG1la3FvZEo1VkVlX01HdHpFZ24tNXRj?oc=5"
+    }
+  ],
+  "source": "fawazahmed0/cdn@latest"
+}

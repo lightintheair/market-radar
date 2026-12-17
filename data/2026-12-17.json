@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-17",
+  "time": "09:33",
+  "fx": {
+    "mxn_cny": 0.3371,
+    "mxn_usd": 0.05023,
+    "data_date": "2026-12-16",
+    "cny_cnh": 1.000951,
+    "cny_hkd": 1.167403,
+    "cny_usd": 0.148995,
+    "cny_eur": 0.139193,
+    "cny_gbp": 0.116743,
+    "cny_jpy": 24.150289,
+    "cny_cad": 0.215551,
+    "cny_aud": 0.232821,
+    "source": "fawazahmed0/cdn@latest"
+  },
+  "platform": [
+    {
+      "title": "EU Hits AliExpress With Record €550M DSA Fine - SupplyChainBrain",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb0VEWEcta0VFZFEya3UxUnNLcmdabFBuTUxNMzg1YVQwNFEwaXhhbjBoenVfMlVWdGlxQncxSU1RNmpLU1dHVzB6a1kzU1lVZ1JKT1hfY3VfQVJTQ2JvUkFES0dqU1JWdFo2SmxCYm5jUS1mZUFwWXZhUHduZ0RQb01ZM3FpQVlmTmllblNMRy1fZXZIV1JUOXcySHZyTWlDRkMyOUpoNWNpVkRMQkc4dVNZNE5CbFYtUXRwVjI3cjY4TF9EcXNGeW9pNkxTUW9idmE4?oc=5",
+      "date": "2026-12-17",
+      "type": "news"
+    },
+    {
+      "title": "Can Europe Regulate China’s E-Commerce Giants Without Closing Its Market? - The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORUhHTnFsZm1Bb0gxMnEwLVRTdk9oajFaM2NjLVhxVHg3VkMwSGlSYWVUTlJ0TWg3alhHRjk2UDk3Qzl6TEFOUG9uazhEZVYySFRqSFk3QnJKazVLOXlZNm1FM2kybVc4VjRBVkg3RkJWaHROU21kYmdfQW5VaWdKVEFIV2YyUDNKUFpaR2tfQ3UwYmN4bHNfbElob0ZGU2d0NEM0a2FKOA?oc=5",
+      "date": "2026-12-17",
+      "type": "news"
+    }
+  ],
+  "macro": [
+    {
+      "title": "Mexico's inflation hits six-month high but core measure undershoots forecasts - Reuters",
+      "source": "墨西哥宏观"
+    },
+    {
+      "title": "Mexico Unexpectedly Cuts Key Rate to 6.25% for ‘Extended Period’ - Bloomberg.com",
+      "source": "Banxico利率"
+    },
+    {
+      "title": "Contracts Executed Between Mexican Companies And Foreigners – The New Mexican Customs Requirements - Legal 500",
+      "source": "墨西哥海关"
+    }
+  ],
+  "competitor": [
+    {
+      "title": "Cross-Border D2C; Temu, Shein, Suburbia Pivot: Week in E-Commerce - Mexico Business News",
+      "source": "Temu墨西哥"
+    },
+    {
+      "title": "REPEAT Sea's Shopee to enter Mexico online market with app launch - Reuters",
+      "source": "Shopee墨西哥"
+    },
+    {
+      "title": "Beyond Silos: Omnichannel Integration, Financial Inclusion - Mexico Business News",
+      "source": "速卖通墨西哥"
+    }
+  ],
+  "outlook": [
+    {
+      "title": "USD/MXN Forecast: Peso Struggles to Recover Despite Mexico's Inflation Data - www.stonex.com",
+      "source": "汇率展望",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM2p5WktxVUpvY1JPckVLdFYycXUtUjFlMHpJZ0ttMEk2d2pHVEpFTjJ6Mklqb3VtdTdET2xxWXJqaWxDNGFQWTRsd0tOUEhSaTJXT2pmVjRJVGtTcC1IOHdJcDFMVDlWVUphZUw0WjdtSk0xM09BeVlsY1pLWVVxVmFMWEhTcXhMMkZ1ZVFkNHVZa3IwQmtibnk0bGZ1S2FXZ01wZXhCM2pEUjdMSmtJWlYzS0tHTGlRTU5XZE5wRjlRcEtkQmFCc2RsY0hPQQ?oc=5"
+    },
+    {
+      "title": "Bank of Mexico holds interest rate, drops signal of prolonged pause - Reuters",
+      "source": "Banxico利率",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT2JLVnpidGx0bUEtYWZtMHFpOUJxNTBnaGxxaDdlSXQtNXNKSVpwLW5FN2lGeG9BaDVDaTZhc0k1b0I3X0NObUNQVnlxQk54MEtUd1BPeVcwRzAxU0YtZU9ZMDI2R2ozZjlTYW5RbTgwQWptRUlKd3RrdFdza2dFbHNGR3VNbUVlUlVOVzhmMVpRR09tRmoxTkFlZzFfRklucUNOZTVaZVplSXc?oc=5"
+    },
+    {
+      "title": "Mexico's Pemex sets January crude oil prices for international buyers - TradingView",
+      "source": "油价",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOGNSTEhSRm1PSVJNbm5ac1U0c3drZk5QOEs2R094WDItRFh4bGF4R0djRUk0QkhfSjRoY1V4NzY3QTZzTFZBR0lOSEdwejhPN25mdWlRWnN5NldybU8yTUZwVlpiVDhQOGplNWlLWUJzeHlKY2xmZjM4Mlh2WTUzNlp4NEpKUWpmSTU3WGxzaDk0eHBRaW9XVmRJQlJmZmxkb2hkY2xLSlEwbjI2Zy0zSW9ERzFjX1RJS1lVSV94cTkzXzhxUjRfVElxMDluZ1dUNTZfdW13?oc=5"
+    },
+    {
+      "title": "Mexico and the US push for an interim trade deal ahead of the G20 summit - ABC News - Breaking News, Latest News and Videos",
+      "source": "美墨贸易",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTFU5ZmJ3TkxadXdVdXVxWFc4Ql9aeFpMQUM1R3g5ckRIYXFwLVZtUTNvSDlmY3hsaTBqZGRDSm0yWkRHaURsRlUtTlZFSVhoalZtYU1CRU9kdS00XzhhRGcwWXRzaFdXQ21EY1ZvcnJYOTJBaGtJRS1lNWxaWkR4VkoySE9lWlBlTXNKZm1GRGJSZXg5aHNhS2stWHhDUdIBowFBVV95cUxQY1prNW1fZGMyNmFXVTlCejNsbzRzRThmbXhTRDZQV2hSMGpfc01MUXQyenNiOHlUbk9uZ1ZkU2lQd0JHRDZvY2k0V1pqd2J2ajl6U2ZEdnVuUVNJVTh5Z0FhZ3dTcXpzRzEzT3BUVWNPNXNEeGpEMTllWkFYb2J3VnBEbW5QekhMWVIyU2xsMDJXTlZSeUYyMUQtY3lreFBxQnFv?oc=5"
+    },
+    {
+      "title": "US Dollar Forecast: DXY Seven-Week Rally Faces Make-or-Break Resistance - FOREX.com",
+      "source": "美元指数",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQajVzemlqZVBxYVVtRko0SEMwLTBNb05mVUVXR2VwTEFwZXE4Ul9xVjQxX21YOWZSSXpmVlhYeUtMRmFOWjZmcDJxU3NhY2RmanRDYmJjNjNGQ2xpNllGQnd2bG56LUVzWEJVbXpFUkExTUlTOFJrRnM5VU9JSjZLT3lNTXpvWVpfUFpRRTlodDRraEh6RjBCbGdlYTZaZmNBSnVfLXFkZjljRlpXazdMTzNNRGtxd2ZLbjdGY1hUTFcxT2FWMjl3?oc=5"
+    }
+  ],
+  "source": "fawazahmed0/cdn@latest"
+}

@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-18",
+  "time": "09:33",
+  "fx": {
+    "mxn_cny": 0.33624,
+    "mxn_usd": 0.05007,
+    "data_date": "2026-12-17",
+    "cny_cnh": 1.000883,
+    "cny_hkd": 1.166329,
+    "cny_usd": 0.148895,
+    "cny_eur": 0.139441,
+    "cny_gbp": 0.116602,
+    "cny_jpy": 24.138322,
+    "cny_cad": 0.215381,
+    "cny_aud": 0.232513,
+    "source": "fawazahmed0/cdn@latest"
+  },
+  "platform": [
+    {
+      "title": "EU Hits AliExpress With Record €550M DSA Fine - SupplyChainBrain",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb0VEWEcta0VFZFEya3UxUnNLcmdabFBuTUxNMzg1YVQwNFEwaXhhbjBoenVfMlVWdGlxQncxSU1RNmpLU1dHVzB6a1kzU1lVZ1JKT1hfY3VfQVJTQ2JvUkFES0dqU1JWdFo2SmxCYm5jUS1mZUFwWXZhUHduZ0RQb01ZM3FpQVlmTmllblNMRy1fZXZIV1JUOXcySHZyTWlDRkMyOUpoNWNpVkRMQkc4dVNZNE5CbFYtUXRwVjI3cjY4TF9EcXNGeW9pNkxTUW9idmE4?oc=5",
+      "date": "2026-12-18",
+      "type": "news"
+    },
+    {
+      "title": "Korea Ends Foreign-Platform Enforcement Gap: Temu and AliExpress Must Name Local Agents - Tech Times",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNVBHZWF6YnYxYzJWcTA0bWpfZ0x1dGpoR2ZjZmd2UDVsRDZzNTBmSjJBM1FyMjh2dEVjQjRCaFpCTUoxTm1mUXlnamQ0YXdQamwtTVBpdDlveHJDZktKWHZXM0hFaXRJNzIwUVZzdzlfUHF5bWdtdF9PZ08xVVZnbkxzNWs1ckZaemE1N0x3a3pRTHQ5VHBvWGo2QVc5MTVkMlJiMElhVlQyY0F4WE9nS1V1Mi1hcjRpendKSWNMQ0xBWnZxUnhFcDlwWFBEd1NaNmZV?oc=5",
+      "date": "2026-12-18",
+      "type": "news"
+    }
+  ],
+  "macro": [
+    {
+      "title": "Mexico's inflation hits six-month high but core measure undershoots forecasts - Reuters",
+      "source": "墨西哥宏观"
+    },
+    {
+      "title": "Banxico Holds Key Interest Rate at 6.25% After Surprise Cut - Bloomberg",
+      "source": "Banxico利率"
+    },
+    {
+      "title": "Contracts Executed Between Mexican Companies And Foreigners – The New Mexican Customs Requirements - Legal 500",
+      "source": "墨西哥海关"
+    }
+  ],
+  "competitor": [
+    {
+      "title": "How Temu, Shein, and TikTok Shop Are Rewriting Mexican Retail - Mexico Business News",
+      "source": "Temu墨西哥"
+    },
+    {
+      "title": "Sea's Shopee to enter Mexico online market with app launch - Reuters",
+      "source": "Shopee墨西哥"
+    },
+    {
+      "title": "Beyond Silos: Omnichannel Integration, Financial Inclusion - Mexico Business News",
+      "source": "速卖通墨西哥"
+    }
+  ],
+  "outlook": [
+    {
+      "title": "USD/MXN Forecast: Mexican Peso Weakness Persists as Year-End Approaches - FOREX.com",
+      "source": "汇率展望",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTHF5a1FibHlZUlhCcTZxWGlxR2FVY3JPMmVTcWhaVVF4QkZCTFFDM1U1WDBqVUpyOFRYb1NROHluNlJNU3pncFdOc2ZSVEtwR3BPTFFCUWo2bFhhXzdjeFNXYnBWZzlHaU1XRkd5VHJRZ1FsYWdoMlZXQWVGaXMwSFV0c1ZXT3lrM3k5Qk1HSnQwYTlHLXp3cnZma0Rrd08tN2ZobE9kX3ZCZS1TMlBmTi1kVW16M2JI0gHEAUFVX3lxTE5ucHRzdm5jRmxCY09UdXNwVVJZdmxlRFZCYUdsR1FyUTk2bllxYmlZWjBSZHRmUGdwMGRwdWlHOE1aVmZDQzlhbUxwalg3cjVsU2dJZndrRThCamVjVUh4ZW5OSGJWUXRyR3Jfa3dMdnpDYnNRSHZuSjhNNDNCQk9pNjlGRmdnTVJHRkx1ME1mQXJfRFNkUVAya0xYUnktYWlDbjBpSE1CUGxDT08yUEEwa1ZfWmxxYVRNcEhyZF9QNF9sdmU?oc=5"
+    },
+    {
+      "title": "Banxico Holds Key Interest Rate at 6.25% After Surprise Cut - Bloomberg",
+      "source": "Banxico利率",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOclh6Y2lOQ3lSdGVKUEQyMVU5Rzgxb1JaT0lpSnB6WUtXM3d0LVZqaHNsWnQ0aGNpRjQ3SDVaTW8weHk1MnlMY09DQUhrMVV4bXBaUWJxejQwVkUtLXJORkxTcVF6NTktVnltS1RqMF9ES0g2a183eTE3TjYyb085Ml9ISnN4eVRmRWVUNHQ2ZWtGb0F5VXRnVExtRkhUT012LWtNcEl1aTQyZlhab0E?oc=5"
+    },
+    {
+      "title": "Mexico's Pemex sets January crude oil prices for international buyers - TradingView",
+      "source": "油价",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOGNSTEhSRm1PSVJNbm5ac1U0c3drZk5QOEs2R094WDItRFh4bGF4R0djRUk0QkhfSjRoY1V4NzY3QTZzTFZBR0lOSEdwejhPN25mdWlRWnN5NldybU8yTUZwVlpiVDhQOGplNWlLWUJzeHlKY2xmZjM4Mlh2WTUzNlp4NEpKUWpmSTU3WGxzaDk0eHBRaW9XVmRJQlJmZmxkb2hkY2xLSlEwbjI2Zy0zSW9ERzFjX1RJS1lVSV94cTkzXzhxUjRfVElxMDluZ1dUNTZfdW13?oc=5"
+    },
+    {
+      "title": "U.S.-Mexico Trade Talks Stall, Adding Uncertainty Ahead of USMCA Review - American Ag Network",
+      "source": "美墨贸易",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWlJrRDd6eExMZ2R4c3RTWWNqZk9SNnp5ZVpzM0FCeFRHSTVaUlJLU2Y5UlItWXE2UXBQOGJlNzBQaUNjZS12ZHFBZks3WE43QmRRWW9FVWxneXlzaUdBVUJNS2NXTUN6MzJ1blBNbi10S1QwM2h2LVJaQlZyMzYzS1RoXzFhZW4xOWFXS1Z4c29DcktiZGJOc0tma3hZd2p4Y0phaEJrV00wRGw1WjBndWFzWExkdw?oc=5"
+    },
+    {
+      "title": "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold - Forex.com",
+      "source": "美元指数",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQk1helpWVWJQV2l4NFViaU1YWGRDVUJLS1VTQWZUQUhlVklqYkRsYnpFQ0c0WlVCcHVIQnpjcURmMjR2d2ZoUG92aTVwbnVzTW9ETE94ZHQzRkJIa045bTdORUFablpFcmZJalY5UVZTOExSdGxqYzJ0RU9MRkJZV3R5QVFYYVUwaUQzcmVaY05ZQkxlSlFta3duUENuaGVDOTNaUENRRTdpOWhkYm14MldZVWg0MUVDbG5mZno4YWQ?oc=5"
+    }
+  ],
+  "source": "fawazahmed0/cdn@latest"
+}

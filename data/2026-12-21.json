@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-21",
+  "time": "09:33",
+  "fx": {
+    "mxn_cny": 0.3365,
+    "mxn_usd": 0.04973,
+    "cny_usd": 0.147783,
+    "source": "open.er-api.com"
+  },
+  "platform": [
+    {
+      "title": "EU Hits AliExpress With Record €550M DSA Fine - SupplyChainBrain",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb0VEWEcta0VFZFEya3UxUnNLcmdabFBuTUxNMzg1YVQwNFEwaXhhbjBoenVfMlVWdGlxQncxSU1RNmpLU1dHVzB6a1kzU1lVZ1JKT1hfY3VfQVJTQ2JvUkFES0dqU1JWdFo2SmxCYm5jUS1mZUFwWXZhUHduZ0RQb01ZM3FpQVlmTmllblNMRy1fZXZIV1JUOXcySHZyTWlDRkMyOUpoNWNpVkRMQkc4dVNZNE5CbFYtUXRwVjI3cjY4TF9EcXNGeW9pNkxTUW9idmE4?oc=5",
+      "date": "2026-12-21",
+      "type": "news"
+    },
+    {
+      "title": "South Korea E-Commerce Rules Force Temu and Shein to Answer for Korean Consumers - Tech Times",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaWxxZHk1cGpuWC1RSnNpd3NiVVpDYU8tTkk0SUNDQ0pnRW5yODBuRXEwSk5kVWNvZldNOE56Q2pPVDMzWE40ekc1aWF2THVSSlN0VGtsbEc0YVU4cDJwSDdOSW1KenJXT2twT3ZUcjZKTDBfZzNCU0cya1UtS040cVNtR1hqbGw0VE9WelcyakItN1RLX0dLUkw3WFF6Rkt5MTNNMzhPZUhscnZLN05RbFJ6eTBQVGhoNk1OZzZERFp4dw?oc=5",
+      "date": "2026-12-21",
+      "type": "news"
+    }
+  ],
+  "macro": [
+    {
+      "title": "Our economic outlook for Mexico - Vanguard Research",
+      "source": "墨西哥宏观"
+    },
+    {
+      "title": "Banxico Holds Key Interest Rate at 6.25% After Surprise Cut - Bloomberg",
+      "source": "Banxico利率"
+    },
+    {
+      "title": "U.S. Enlists Mexico in Trade Enforcement Crackdown - Sandler, Travis &amp; Rosenberg, P.A.",
+      "source": "墨西哥海关"
+    }
+  ],
+  "competitor": [
+    {
+      "title": "How Temu, Shein, and TikTok Shop Are Rewriting Mexican Retail - Mexico Business News",
+      "source": "Temu墨西哥"
+    },
+    {
+      "title": "REPEAT Sea's Shopee to enter Mexico online market with app launch - Reuters",
+      "source": "Shopee墨西哥"
+    },
+    {
+      "title": "10 Top Ecommerce Companies List and Guide (2026) - Shopify",
+      "source": "速卖通墨西哥"
+    }
+  ],
+  "outlook": [
+    {
+      "title": "USD/MXN Forecast: Mexican Peso Weakness Persists as Year-End Approaches - Forex.com",
+      "source": "汇率展望",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTHF5a1FibHlZUlhCcTZxWGlxR2FVY3JPMmVTcWhaVVF4QkZCTFFDM1U1WDBqVUpyOFRYb1NROHluNlJNU3pncFdOc2ZSVEtwR3BPTFFCUWo2bFhhXzdjeFNXYnBWZzlHaU1XRkd5VHJRZ1FsYWdoMlZXQWVGaXMwSFV0c1ZXT3lrM3k5Qk1HSnQwYTlHLXp3cnZma0Rrd08tN2ZobE9kX3ZCZS1TMlBmTi1kVW16M2JI?oc=5"
+    },
+    {
+      "title": "Mexico central bank holds rate at 6.25%, suggests rates will remain steady - Reuters",
+      "source": "Banxico利率",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUnBJelQxT0k2clBHZ2J6NnJLa0JaU2VZd281QXhoWmZvXzFPcFR3YnFWNFkzemthT0FjOWVtNnJrSjM2Q2ZoYld0bFRpc2VyaVIxeFhMNGU2VFRYR09DLW1iZVBSS0tHWHdEY3JxTHV1ZWFJbmNPQnRndlhwUjBUTnpvQ3lBZTNVSE1xc2pZTC1UdGxRMmIyQUpncFBpbnkxM3FDSVk2UTkxemV5MVNaUTVydXhiOGFYLVZZ?oc=5"
+    },
+    {
+      "title": "Mexico's Pemex sets January crude oil prices for international buyers - TradingView",
+      "source": "油价",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOGNSTEhSRm1PSVJNbm5ac1U0c3drZk5QOEs2R094WDItRFh4bGF4R0djRUk0QkhfSjRoY1V4NzY3QTZzTFZBR0lOSEdwejhPN25mdWlRWnN5NldybU8yTUZwVlpiVDhQOGplNWlLWUJzeHlKY2xmZjM4Mlh2WTUzNlp4NEpKUWpmSTU3WGxzaDk0eHBRaW9XVmRJQlJmZmxkb2hkY2xLSlEwbjI2Zy0zSW9ERzFjX1RJS1lVSV94cTkzXzhxUjRfVElxMDluZ1dUNTZfdW13?oc=5"
+    },
+    {
+      "title": "Mexico and U.S. fail to reach trade deal ahead of G20 - PBS",
+      "source": "美墨贸易",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ2NfdmM4NDNiZkJEMzFsQ0JUdjFBeFoybE9VODdkeE9kWFVOdXIyZkdxNXpMMVFHeFk2YktIMnRnSU9BcFBQT3ZRVDd5cVVNWUowR3RoUnVqbDNVaXVqOER3azRFRUN2Vmh2THJrbk1CRmxISVVHcXcyMnNpNmZBeWJHVGo5dFhMQzMwVGVZTkrSAZYBQVVfeXFMTWx2dEs0b00tR1RYVTNwT2lqZUNHU3B6MXJkSHFtNXVnYUhNb1B5Mmh0VGgzSm4zZ0JmWDVJSDBqYnA0ZlBFaFJfZU5zaGhrMnJNbmtfOTFKWlJFcFFsNHRPS2NHUVFnQXhxTHdOUkhUcVdNSzVXazFIRHVXRlZhMFBTUVRLUWE5MnVOWE43bDZaRE45RWtn?oc=5"
+    },
+    {
+      "title": "US Dollar Forecast: DXY Seven-Week Rally Faces Make-or-Break Resistance - FOREX.com",
+      "source": "美元指数",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQajVzemlqZVBxYVVtRko0SEMwLTBNb05mVUVXR2VwTEFwZXE4Ul9xVjQxX21YOWZSSXpmVlhYeUtMRmFOWjZmcDJxU3NhY2RmanRDYmJjNjNGQ2xpNllGQnd2bG56LUVzWEJVbXpFUkExTUlTOFJrRnM5VU9JSjZLT3lNTXpvWVpfUFpRRTlodDRraEh6RjBCbGdlYTZaZmNBSnVfLXFkZjljRlpXazdMTzNNRGtxd2ZLbjdGY1hUTFcxT2FWMjl3?oc=5"
+    }
+  ],
+  "source": "open.er-api.com"
+}

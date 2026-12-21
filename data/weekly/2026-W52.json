@@ -1,0 +1,44 @@
+{
+  "week": "2026-W52",
+  "date": "2026-12-21",
+  "platform": [],
+  "macro": [
+    {
+      "title": "Mexico inflation accelerates in early August - Reuters",
+      "source": "墨西哥通胀",
+      "category": "macro"
+    },
+    {
+      "title": "Banxico Holds Key Interest Rate at 6.25% After Surprise Cut - Bloomberg",
+      "source": "Banxico利率",
+      "category": "macro"
+    },
+    {
+      "title": "U.S. Enlists Mexico in Trade Enforcement Crackdown - Sandler, Travis &amp; Rosenberg, P.A.",
+      "source": "墨西哥海关/关税",
+      "category": "macro"
+    },
+    {
+      "title": "Mexico's GDP to Grow 2% Through 2028 Amid Trade Risks: OECD - Mexico Business News",
+      "source": "墨西哥经济",
+      "category": "macro"
+    }
+  ],
+  "competitor": [
+    {
+      "title": "Temu Revenue and Usage Statistics (2027) - Business of Apps",
+      "source": "Temu墨西哥",
+      "category": "competitor"
+    },
+    {
+      "title": "Mexico Social Commerce Intelligence Report 2026: A $96.95 Billion Market by 2031 - Meta, Amazon and Mercado Libre Continue to Shape Conversion Dynamics, New Entrants Expand Through TikTok - Yahoo Finance",
+      "source": "Shopee墨西哥",
+      "category": "competitor"
+    },
+    {
+      "title": "Temu and Shein in Europe: sales in Germany fall by 35.5% - Around Prague",
+      "source": "速卖通墨西哥市场",
+      "category": "competitor"
+    }
+  ]
+}

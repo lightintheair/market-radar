@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-23",
+  "time": "09:33",
+  "fx": {
+    "mxn_cny": 0.3361,
+    "mxn_usd": 0.05009,
+    "cny_usd": 0.14903,
+    "source": "open.er-api.com"
+  },
+  "platform": [
+    {
+      "title": "EU Hits AliExpress With Record €550M DSA Fine - SupplyChainBrain",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb0VEWEcta0VFZFEya3UxUnNLcmdabFBuTUxNMzg1YVQwNFEwaXhhbjBoenVfMlVWdGlxQncxSU1RNmpLU1dHVzB6a1kzU1lVZ1JKT1hfY3VfQVJTQ2JvUkFES0dqU1JWdFo2SmxCYm5jUS1mZUFwWXZhUHduZ0RQb01ZM3FpQVlmTmllblNMRy1fZXZIV1JUOXcySHZyTWlDRkMyOUpoNWNpVkRMQkc4dVNZNE5CbFYtUXRwVjI3cjY4TF9EcXNGeW9pNkxTUW9idmE4?oc=5",
+      "date": "2026-12-23",
+      "type": "news"
+    },
+    {
+      "title": "South Korea E-Commerce Rules Force Temu and Shein to Answer for Korean Consumers - Tech Times",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaWxxZHk1cGpuWC1RSnNpd3NiVVpDYU8tTkk0SUNDQ0pnRW5yODBuRXEwSk5kVWNvZldNOE56Q2pPVDMzWE40ekc1aWF2THVSSlN0VGtsbEc0YVU4cDJwSDdOSW1KenJXT2twT3ZUcjZKTDBfZzNCU0cya1UtS040cVNtR1hqbGw0VE9WelcyakItN1RLX0dLUkw3WFF6Rkt5MTNNMzhPZUhscnZLN05RbFJ6eTBQVGhoNk1OZzZERFp4dw?oc=5",
+      "date": "2026-12-23",
+      "type": "news"
+    }
+  ],
+  "macro": [
+    {
+      "title": "The Economist: Mexico is 14th best-performing economy of 2026 - Mexico News Daily",
+      "source": "墨西哥宏观"
+    },
+    {
+      "title": "Banxico Holds Key Interest Rate at 6.25% After Surprise Cut - Bloomberg.com",
+      "source": "Banxico利率"
+    },
+    {
+      "title": "U.S. Enlists Mexico in Trade Enforcement Crackdown - Sandler, Travis &amp; Rosenberg, P.A.",
+      "source": "墨西哥海关"
+    }
+  ],
+  "competitor": [
+    {
+      "title": "How Temu, Shein, and TikTok Shop Are Rewriting Mexican Retail - Mexico Business News",
+      "source": "Temu墨西哥"
+    },
+    {
+      "title": "REPEAT Sea's Shopee to enter Mexico online market with app launch - Reuters",
+      "source": "Shopee墨西哥"
+    },
+    {
+      "title": "10 Top Ecommerce Companies List and Guide (2026) - Shopify",
+      "source": "速卖通墨西哥"
+    }
+  ],
+  "outlook": [
+    {
+      "title": "Mexican Peso faces a turbulent 2027 as carry trade advantage fades - FXStreet",
+      "source": "汇率展望",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM3J2MUl2anVNak9XaFhhbHMwRkZtZG9oSTdoQ3VnSlNISjl0YjJiY0pZdFlwZ0p0bU9rQlctaGZCenRMSFZ5WGFMN3dvbDhkbGxldmZ0QnY1alp1cjVXUkZlRzVaZW9MYjY2UzFCSG1VVG9oUmRTbXlOZUxXVVdaVVhJMEZYY2hURnJyTWJpdUZobEhQVHJJLUdWNUlOWFpQVUhTT1VFdWNtYU5NWE9SUDcyaE5waGJMcEJSUkRMT1VTd0hGSXZyUlQxSXZEWWRn?oc=5"
+    },
+    {
+      "title": "Banxico Holds Key Interest Rate at 6.25% After Surprise Cut - Bloomberg.com",
+      "source": "Banxico利率",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOclh6Y2lOQ3lSdGVKUEQyMVU5Rzgxb1JaT0lpSnB6WUtXM3d0LVZqaHNsWnQ0aGNpRjQ3SDVaTW8weHk1MnlMY09DQUhrMVV4bXBaUWJxejQwVkUtLXJORkxTcVF6NTktVnltS1RqMF9ES0g2a183eTE3TjYyb085Ml9ISnN4eVRmRWVUNHQ2ZWtGb0F5VXRnVExtRkhUT012LWtNcEl1aTQyZlhab0E?oc=5"
+    },
+    {
+      "title": "Mexico's Pemex sets January crude oil prices for international buyers - TradingView",
+      "source": "油价",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOGNSTEhSRm1PSVJNbm5ac1U0c3drZk5QOEs2R094WDItRFh4bGF4R0djRUk0QkhfSjRoY1V4NzY3QTZzTFZBR0lOSEdwejhPN25mdWlRWnN5NldybU8yTUZwVlpiVDhQOGplNWlLWUJzeHlKY2xmZjM4Mlh2WTUzNlp4NEpKUWpmSTU3WGxzaDk0eHBRaW9XVmRJQlJmZmxkb2hkY2xLSlEwbjI2Zy0zSW9ERzFjX1RJS1lVSV94cTkzXzhxUjRfVElxMDluZ1dUNTZfdW13?oc=5"
+    },
+    {
+      "title": "Mexico and the US push for an interim trade deal ahead of the G20 summit - ABC News - Breaking News, Latest News and Videos",
+      "source": "美墨贸易",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTFU5ZmJ3TkxadXdVdXVxWFc4Ql9aeFpMQUM1R3g5ckRIYXFwLVZtUTNvSDlmY3hsaTBqZGRDSm0yWkRHaURsRlUtTlZFSVhoalZtYU1CRU9kdS00XzhhRGcwWXRzaFdXQ21EY1ZvcnJYOTJBaGtJRS1lNWxaWkR4VkoySE9lWlBlTXNKZm1GRGJSZXg5aHNhS2stWHhDUdIBowFBVV95cUxQY1prNW1fZGMyNmFXVTlCejNsbzRzRThmbXhTRDZQV2hSMGpfc01MUXQyenNiOHlUbk9uZ1ZkU2lQd0JHRDZvY2k0V1pqd2J2ajl6U2ZEdnVuUVNJVTh5Z0FhZ3dTcXpzRzEzT3BUVWNPNXNEeGpEMTllWkFYb2J3VnBEbW5QekhMWVIyU2xsMDJXTlZSeUYyMUQtY3lreFBxQnFv?oc=5"
+    },
+    {
+      "title": "US Dollar Index Price Forecast: DXY flirts with 38.2% Fibo. support near 105.80 - FXStreet",
+      "source": "美元指数",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNUZmNE9Ra3B4Wkc3cE5zVzcyamIzX3diYUNMVTRhQmpYMUZzc3JfbHczd3VTS1ZPVU8zcW51Q2cycTZhbTFKaUJ5eVBQZmtRWXhUR21sa3kwSXZ3dUJoa0Rac2tZMVdsR1l4VzBYMDBCRlB3dTZybm9SZm9oOUpiXzJKZlBnT1l4TU1YMkhKaEpJVFFVeHM0SEdEQlFNMUNwcFhSUHM3LWY1SXBQZFgybVhSN3ExY2Zm?oc=5"
+    }
+  ],
+  "source": "open.er-api.com"
+}

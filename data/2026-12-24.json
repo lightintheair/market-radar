@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-24",
+  "time": "09:33",
+  "fx": {
+    "mxn_cny": 0.3361,
+    "mxn_usd": 0.05014,
+    "cny_usd": 0.149191,
+    "source": "open.er-api.com"
+  },
+  "platform": [
+    {
+      "title": "EU Hits AliExpress With Record €550M DSA Fine - SupplyChainBrain",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb0VEWEcta0VFZFEya3UxUnNLcmdabFBuTUxNMzg1YVQwNFEwaXhhbjBoenVfMlVWdGlxQncxSU1RNmpLU1dHVzB6a1kzU1lVZ1JKT1hfY3VfQVJTQ2JvUkFES0dqU1JWdFo2SmxCYm5jUS1mZUFwWXZhUHduZ0RQb01ZM3FpQVlmTmllblNMRy1fZXZIV1JUOXcySHZyTWlDRkMyOUpoNWNpVkRMQkc4dVNZNE5CbFYtUXRwVjI3cjY4TF9EcXNGeW9pNkxTUW9idmE4?oc=5",
+      "date": "2026-12-24",
+      "type": "news"
+    },
+    {
+      "title": "South Korea E-Commerce Rules Force Temu and Shein to Answer for Korean Consumers - Tech Times",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaWxxZHk1cGpuWC1RSnNpd3NiVVpDYU8tTkk0SUNDQ0pnRW5yODBuRXEwSk5kVWNvZldNOE56Q2pPVDMzWE40ekc1aWF2THVSSlN0VGtsbEc0YVU4cDJwSDdOSW1KenJXT2twT3ZUcjZKTDBfZzNCU0cya1UtS040cVNtR1hqbGw0VE9WelcyakItN1RLX0dLUkw3WFF6Rkt5MTNNMzhPZUhscnZLN05RbFJ6eTBQVGhoNk1OZzZERFp4dw?oc=5",
+      "date": "2026-12-24",
+      "type": "news"
+    }
+  ],
+  "macro": [
+    {
+      "title": "The Economist: Mexico is 14th best-performing economy of 2026 - Mexico News Daily",
+      "source": "墨西哥宏观"
+    },
+    {
+      "title": "Rate Cuts, Digital Payments, Debt: The Year in Finance - Mexico Business News",
+      "source": "Banxico利率"
+    },
+    {
+      "title": "USMCA Origin Rules and Tariffs Reshape Auto Landed Costs - Mexico Business News",
+      "source": "墨西哥海关"
+    }
+  ],
+  "competitor": [
+    {
+      "title": "How Temu, Shein, and TikTok Shop Are Rewriting Mexican Retail - Mexico Business News",
+      "source": "Temu墨西哥"
+    },
+    {
+      "title": "Sea's Shopee to enter Mexico online market with app launch - Reuters",
+      "source": "Shopee墨西哥"
+    },
+    {
+      "title": "10 Top Ecommerce Companies List and Guide (2026) - Shopify",
+      "source": "速卖通墨西哥"
+    }
+  ],
+  "outlook": [
+    {
+      "title": "Mexican Peso faces a turbulent 2027 as carry trade advantage fades - FXStreet",
+      "source": "汇率展望",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM3J2MUl2anVNak9XaFhhbHMwRkZtZG9oSTdoQ3VnSlNISjl0YjJiY0pZdFlwZ0p0bU9rQlctaGZCenRMSFZ5WGFMN3dvbDhkbGxldmZ0QnY1alp1cjVXUkZlRzVaZW9MYjY2UzFCSG1VVG9oUmRTbXlOZUxXVVdaVVhJMEZYY2hURnJyTWJpdUZobEhQVHJJLUdWNUlOWFpQVUhTT1VFdWNtYU5NWE9SUDcyaE5waGJMcEJSUkRMT1VTd0hGSXZyUlQxSXZEWWRn?oc=5"
+    },
+    {
+      "title": "Mexico Inflation Soars to Two-Year High in Test for Banxico - Bloomberg.com",
+      "source": "Banxico利率",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZkl1dTBXSVp3TlRFMWFKVDZPUkV2Q1o5bk1DaFR4cWdoNHlxTUJWLWo5UklESDhnMjBzMmp5WkFpaUgtOGlvOUlocXBfeW9SbXRHQWFVbUlPRE9tSFlUeWFUTi1LeEdCdmNfcGxrMDVpX2hTZGR6UDdzcGlITkpYSFhmdTRRd0ozMktidVd6eE9FLVhwWTJyUENfRzl5QS1qWmdaZzMteG5ldDl0R283U3NaNXM?oc=5"
+    },
+    {
+      "title": "Mexico's Pemex sets January crude oil prices for international buyers - TradingView",
+      "source": "油价",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOGNSTEhSRm1PSVJNbm5ac1U0c3drZk5QOEs2R094WDItRFh4bGF4R0djRUk0QkhfSjRoY1V4NzY3QTZzTFZBR0lOSEdwejhPN25mdWlRWnN5NldybU8yTUZwVlpiVDhQOGplNWlLWUJzeHlKY2xmZjM4Mlh2WTUzNlp4NEpKUWpmSTU3WGxzaDk0eHBRaW9XVmRJQlJmZmxkb2hkY2xLSlEwbjI2Zy0zSW9ERzFjX1RJS1lVSV94cTkzXzhxUjRfVElxMDluZ1dUNTZfdW13?oc=5"
+    },
+    {
+      "title": "Mexico-US Tariff Talks Face Constitutional Disputes - Mexico Business News",
+      "source": "美墨贸易",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaFNKellMcTZWUHcwUU1ucjFJWGhMQU1GTjAxbEJOVERXRzhMamoxSmctVldEOWJWbl9ibGFXUGZfTHRDbGJwUXFuTUUyaW92UGhSNkh2aUdFSFgtWDNSQUZEeWdSZ1FRckxnNXpyV3hnV09SVlZGODVhTGF2SXhUcE9CNVBhLXJsOU5Zak1fc1lRNUxVSGpNbjlDX1RpdW9DMTVLUWppdVQ?oc=5"
+    },
+    {
+      "title": "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold - Forex.com",
+      "source": "美元指数",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQk1helpWVWJQV2l4NFViaU1YWGRDVUJLS1VTQWZUQUhlVklqYkRsYnpFQ0c0WlVCcHVIQnpjcURmMjR2d2ZoUG92aTVwbnVzTW9ETE94ZHQzRkJIa045bTdORUFablpFcmZJalY5UVZTOExSdGxqYzJ0RU9MRkJZV3R5QVFYYVUwaUQzcmVaY05ZQkxlSlFta3duUENuaGVDOTNaUENRRTdpOWhkYm14MldZVWg0MUVDbG5mZno4YWQ?oc=5"
+    }
+  ],
+  "source": "open.er-api.com"
+}

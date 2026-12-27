@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-27",
+  "time": "09:33",
+  "fx": {
+    "mxn_cny": 0.3375,
+    "mxn_usd": 0.05035,
+    "cny_usd": 0.149173,
+    "source": "open.er-api.com"
+  },
+  "platform": [
+    {
+      "title": "Korea Ends Foreign-Platform Enforcement Gap: Temu and AliExpress Must Name Local Agents - Tech Times",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNVBHZWF6YnYxYzJWcTA0bWpfZ0x1dGpoR2ZjZmd2UDVsRDZzNTBmSjJBM1FyMjh2dEVjQjRCaFpCTUoxTm1mUXlnamQ0YXdQamwtTVBpdDlveHJDZktKWHZXM0hFaXRJNzIwUVZzdzlfUHF5bWdtdF9PZ08xVVZnbkxzNWs1ckZaemE1N0x3a3pRTHQ5VHBvWGo2QVc5MTVkMlJiMElhVlQyY0F4WE9nS1V1Mi1hcjRpendKSWNMQ0xBWnZxUnhFcDlwWFBEd1NaNmZV?oc=5",
+      "date": "2026-12-27",
+      "type": "news"
+    },
+    {
+      "title": "EU Hits AliExpress With Record €550M DSA Fine - SupplyChainBrain",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb0VEWEcta0VFZFEya3UxUnNLcmdabFBuTUxNMzg1YVQwNFEwaXhhbjBoenVfMlVWdGlxQncxSU1RNmpLU1dHVzB6a1kzU1lVZ1JKT1hfY3VfQVJTQ2JvUkFES0dqU1JWdFo2SmxCYm5jUS1mZUFwWXZhUHduZ0RQb01ZM3FpQVlmTmllblNMRy1fZXZIV1JUOXcySHZyTWlDRkMyOUpoNWNpVkRMQkc4dVNZNE5CbFYtUXRwVjI3cjY4TF9EcXNGeW9pNkxTUW9idmE4?oc=5",
+      "date": "2026-12-27",
+      "type": "news"
+    }
+  ],
+  "macro": [
+    {
+      "title": "Our economic outlook for Mexico - Vanguard Research",
+      "source": "墨西哥宏观"
+    },
+    {
+      "title": "Inflation Hits 4.68%, Banxico's 6.25% Rate: The Week in Finance - Mexico Business News",
+      "source": "Banxico利率"
+    },
+    {
+      "title": "Mexico Establishes Tariff Quotas On Imports Of Rice, Pork, And Beef - Legal 500",
+      "source": "墨西哥海关"
+    }
+  ],
+  "competitor": [
+    {
+      "title": "How Temu, Shein, and TikTok Shop Are Rewriting Mexican Retail - Mexico Business News",
+      "source": "Temu墨西哥"
+    },
+    {
+      "title": "REPEAT Sea's Shopee to enter Mexico online market with app launch - Reuters",
+      "source": "Shopee墨西哥"
+    },
+    {
+      "title": "10 Top Ecommerce Companies List and Guide (2026) - Shopify",
+      "source": "速卖通墨西哥"
+    }
+  ],
+  "outlook": [
+    {
+      "title": "Mexican Peso faces a turbulent 2027 as carry trade advantage fades - FXStreet",
+      "source": "汇率展望",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM3J2MUl2anVNak9XaFhhbHMwRkZtZG9oSTdoQ3VnSlNISjl0YjJiY0pZdFlwZ0p0bU9rQlctaGZCenRMSFZ5WGFMN3dvbDhkbGxldmZ0QnY1alp1cjVXUkZlRzVaZW9MYjY2UzFCSG1VVG9oUmRTbXlOZUxXVVdaVVhJMEZYY2hURnJyTWJpdUZobEhQVHJJLUdWNUlOWFpQVUhTT1VFdWNtYU5NWE9SUDcyaE5waGJMcEJSUkRMT1VTd0hGSXZyUlQxSXZEWWRn?oc=5"
+    },
+    {
+      "title": "Inflation Hits 4.68%, Banxico's 6.25% Rate: The Week in Finance - Mexico Business News",
+      "source": "Banxico利率",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMDNlWHhhZEg5Q1I1dnAwLWZBdGVtRmtiNklhaU5HdFdxc2Q5T242ZXp3MDFvN0JiX1JFOVprTzBWVm11M0RKTWZObkVrbDF5YlFGX2ZjWkdMcUFpaC1uMUtxdUJTNk9icjA0MFByT1U5YUtxUUI3UWRpQU0tX2UxaDJyN29leHFadGRBNmRfblQ0R1BD?oc=5"
+    },
+    {
+      "title": "How Pemex Manages to Lose Money in Era of Booming Oil Profits - Bloomberg.com",
+      "source": "油价",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT3dBMmRzdG5JNXNOa0VmYjZSYzhIM0c4djJjN1lTeTFVWFdvaVZPcXZyblhTOEZQcFpuNVZBZVFWcVdGVXI0ZTl2azdCcWFzWGFKUTFzb282eWhLQ24wdXlqQkswRlVYRFVLWkZpbnBnRzV1YUNMT1ZtaVFuQUhQTk5WYnU2ZjlVTmkxUGFzWGZ3WkxwSFJrdWRjX1M3a3RWU2VXbXladlV3VUk0R3lwNGtB?oc=5"
+    },
+    {
+      "title": "Trump Says He Does Not Care About USMCA as US, Canada Plan Trade Talks - EnergyNow",
+      "source": "美墨贸易",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUW9JV3ZqZXctbEZTeGh4NUZoX24wbC1XSWJLaVpqVDRpMEsyc2VsM0xQaUFGeEZnaXFNU21ZWUN5WkNqR1VfX0k4WEMzckpfSXNoYTdCVmQyTWl5MWlZVWQ3WWxuYWdveWwwVU84eElDQ2JQZWdwdno4UUFOV2dYZWthSHZmbU5LUm5rOWFPam85SHVFY3V1bjBKOUY0eURv?oc=5"
+    },
+    {
+      "title": "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold - Forex.com",
+      "source": "美元指数",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQk1helpWVWJQV2l4NFViaU1YWGRDVUJLS1VTQWZUQUhlVklqYkRsYnpFQ0c0WlVCcHVIQnpjcURmMjR2d2ZoUG92aTVwbnVzTW9ETE94ZHQzRkJIa045bTdORUFablpFcmZJalY5UVZTOExSdGxqYzJ0RU9MRkJZV3R5QVFYYVUwaUQzcmVaY05ZQkxlSlFta3duUENuaGVDOTNaUENRRTdpOWhkYm14MldZVWg0MUVDbG5mZno4YWQ?oc=5"
+    }
+  ],
+  "source": "open.er-api.com"
+}

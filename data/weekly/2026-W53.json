@@ -1,0 +1,44 @@
+{
+  "week": "2026-W53",
+  "date": "2026-12-28",
+  "platform": [],
+  "macro": [
+    {
+      "title": "Manufacturing Activity Grows 0.3% in November 2026: INEGI - Mexico Business News",
+      "source": "墨西哥通胀",
+      "category": "macro"
+    },
+    {
+      "title": "Inflation Hits 4.68%, Banxico's 6.25% Rate: The Week in Finance - Mexico Business News",
+      "source": "Banxico利率",
+      "category": "macro"
+    },
+    {
+      "title": "Mexico Establishes Tariff Quotas On Imports Of Rice, Pork, And Beef - Legal 500",
+      "source": "墨西哥海关/关税",
+      "category": "macro"
+    },
+    {
+      "title": "Mexico’s Place in Latin America’s Economy: Per-Capita GDP and New Growth Signals - International Business Times",
+      "source": "墨西哥经济",
+      "category": "macro"
+    }
+  ],
+  "competitor": [
+    {
+      "title": "Cross-Border D2C; Temu, Shein, Suburbia Pivot: Week in E-Commerce - Mexico Business News",
+      "source": "Temu墨西哥",
+      "category": "competitor"
+    },
+    {
+      "title": "Meta’s AI agent for WhatsApp Business is now available globally - TechCrunch",
+      "source": "Shopee墨西哥",
+      "category": "competitor"
+    },
+    {
+      "title": "Latin America Ecommerce Market Shares 2026 - eMarketer",
+      "source": "速卖通墨西哥市场",
+      "category": "competitor"
+    }
+  ]
+}

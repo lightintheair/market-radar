@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-29",
+  "time": "09:33",
+  "fx": {
+    "mxn_cny": 0.33584,
+    "mxn_usd": 0.05024,
+    "data_date": "2026-12-28",
+    "cny_cnh": 1.000353,
+    "cny_hkd": 1.172565,
+    "cny_usd": 0.149594,
+    "cny_eur": 0.140049,
+    "cny_gbp": 0.1172,
+    "cny_jpy": 24.287343,
+    "cny_cad": 0.21472,
+    "cny_aud": 0.230357,
+    "source": "fawazahmed0/cdn@latest"
+  },
+  "platform": [
+    {
+      "title": "Korea Ends Foreign-Platform Enforcement Gap: Temu and AliExpress Must Name Local Agents - Tech Times",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNVBHZWF6YnYxYzJWcTA0bWpfZ0x1dGpoR2ZjZmd2UDVsRDZzNTBmSjJBM1FyMjh2dEVjQjRCaFpCTUoxTm1mUXlnamQ0YXdQamwtTVBpdDlveHJDZktKWHZXM0hFaXRJNzIwUVZzdzlfUHF5bWdtdF9PZ08xVVZnbkxzNWs1ckZaemE1N0x3a3pRTHQ5VHBvWGo2QVc5MTVkMlJiMElhVlQyY0F4WE9nS1V1Mi1hcjRpendKSWNMQ0xBWnZxUnhFcDlwWFBEd1NaNmZV?oc=5",
+      "date": "2026-12-29",
+      "type": "news"
+    },
+    {
+      "title": "EU Hits AliExpress With Record €550M DSA Fine - SupplyChainBrain",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb0VEWEcta0VFZFEya3UxUnNLcmdabFBuTUxNMzg1YVQwNFEwaXhhbjBoenVfMlVWdGlxQncxSU1RNmpLU1dHVzB6a1kzU1lVZ1JKT1hfY3VfQVJTQ2JvUkFES0dqU1JWdFo2SmxCYm5jUS1mZUFwWXZhUHduZ0RQb01ZM3FpQVlmTmllblNMRy1fZXZIV1JUOXcySHZyTWlDRkMyOUpoNWNpVkRMQkc4dVNZNE5CbFYtUXRwVjI3cjY4TF9EcXNGeW9pNkxTUW9idmE4?oc=5",
+      "date": "2026-12-29",
+      "type": "news"
+    }
+  ],
+  "macro": [
+    {
+      "title": "Our economic outlook for Mexico - Vanguard Research",
+      "source": "墨西哥宏观"
+    },
+    {
+      "title": "Inflation Hits 4.68%, Banxico's 6.25% Rate: The Week in Finance - Mexico Business News",
+      "source": "Banxico利率"
+    },
+    {
+      "title": "Mexico Establishes Tariff Quotas On Imports Of Rice, Pork, And Beef - Legal 500",
+      "source": "墨西哥海关"
+    }
+  ],
+  "competitor": [
+    {
+      "title": "Cross-Border D2C; Temu, Shein, Suburbia Pivot: Week in E-Commerce - Mexico Business News",
+      "source": "Temu墨西哥"
+    },
+    {
+      "title": "REPEAT Sea's Shopee to enter Mexico online market with app launch - Reuters",
+      "source": "Shopee墨西哥"
+    },
+    {
+      "title": "Beyond Silos: Omnichannel Integration, Financial Inclusion - Mexico Business News",
+      "source": "速卖通墨西哥"
+    }
+  ],
+  "outlook": [
+    {
+      "title": "Mexican Peso faces a turbulent 2027 as carry trade advantage fades - FXStreet",
+      "source": "汇率展望",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM3J2MUl2anVNak9XaFhhbHMwRkZtZG9oSTdoQ3VnSlNISjl0YjJiY0pZdFlwZ0p0bU9rQlctaGZCenRMSFZ5WGFMN3dvbDhkbGxldmZ0QnY1alp1cjVXUkZlRzVaZW9MYjY2UzFCSG1VVG9oUmRTbXlOZUxXVVdaVVhJMEZYY2hURnJyTWJpdUZobEhQVHJJLUdWNUlOWFpQVUhTT1VFdWNtYU5NWE9SUDcyaE5waGJMcEJSUkRMT1VTd0hGSXZyUlQxSXZEWWRn?oc=5"
+    },
+    {
+      "title": "Inflation Hits 4.68%, Banxico's 6.25% Rate: The Week in Finance - Mexico Business News",
+      "source": "Banxico利率",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMDNlWHhhZEg5Q1I1dnAwLWZBdGVtRmtiNklhaU5HdFdxc2Q5T242ZXp3MDFvN0JiX1JFOVprTzBWVm11M0RKTWZObkVrbDF5YlFGX2ZjWkdMcUFpaC1uMUtxdUJTNk9icjA0MFByT1U5YUtxUUI3UWRpQU0tX2UxaDJyN29leHFadGRBNmRfblQ0R1BD?oc=5"
+    },
+    {
+      "title": "How Pemex Manages to Lose Money in Era of Booming Oil Profits - Bloomberg.com",
+      "source": "油价",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT3dBMmRzdG5JNXNOa0VmYjZSYzhIM0c4djJjN1lTeTFVWFdvaVZPcXZyblhTOEZQcFpuNVZBZVFWcVdGVXI0ZTl2azdCcWFzWGFKUTFzb282eWhLQ24wdXlqQkswRlVYRFVLWkZpbnBnRzV1YUNMT1ZtaVFuQUhQTk5WYnU2ZjlVTmkxUGFzWGZ3WkxwSFJrdWRjX1M3a3RWU2VXbXladlV3VUk0R3lwNGtB?oc=5"
+    },
+    {
+      "title": "US, Canada Trade Negotiators Meet After Trump Sets New Tariff Deadline - EnergyNow.com",
+      "source": "美墨贸易",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZFFXR09yZWZFb0g0RTUycGVURG83NHFKR2xGZm96U2lzT000cnRTMmplcnIxd2h5QXU5cEtwdUpreWg1NlZpWXg4TnBDWEs1UjgzT3VIeXNZMnljUTdkR0Z1djZtMTFaODBVOWJIZ1hsZVUxREx5TkVIcmtQLWFOTnJtbGZFVzZUWUQ0SFNCV3prNl9odjlBQ2pJQk14N1BhZ2c?oc=5"
+    },
+    {
+      "title": "US Dollar Price Forecast: DXY Holds 106.07 Before Fed Minutes as EUR/USD, GBP/USD Slip - Yahoo Finance Singapore",
+      "source": "美元指数",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdDM2ZHhScl96ME5uckczVmVRb09ZVkFucEg3RlpOcEpoZG5ZaTZWYjRyOEhCdjlDMmNCWTdqTGVud2trR2JsX3RncmFETGxrX0hWcmNiTmM3SXFqMFFNVjB0UU9rWm9zdndkcmQ5V05LYmdlV3QzTEdMUkhreEpua0QtTQ?oc=5"
+    }
+  ],
+  "source": "fawazahmed0/cdn@latest"
+}

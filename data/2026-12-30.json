@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-30",
+  "time": "09:33",
+  "fx": {
+    "mxn_cny": 0.33609,
+    "mxn_usd": 0.05035,
+    "data_date": "2026-12-29",
+    "cny_cnh": 1.000034,
+    "cny_hkd": 1.174366,
+    "cny_usd": 0.149826,
+    "cny_eur": 0.140474,
+    "cny_gbp": 0.1173,
+    "cny_jpy": 24.38464,
+    "cny_cad": 0.215252,
+    "cny_aud": 0.230117,
+    "source": "fawazahmed0/cdn@latest"
+  },
+  "platform": [
+    {
+      "title": "EU Hits AliExpress With Record €550M DSA Fine - SupplyChainBrain",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb0VEWEcta0VFZFEya3UxUnNLcmdabFBuTUxNMzg1YVQwNFEwaXhhbjBoenVfMlVWdGlxQncxSU1RNmpLU1dHVzB6a1kzU1lVZ1JKT1hfY3VfQVJTQ2JvUkFES0dqU1JWdFo2SmxCYm5jUS1mZUFwWXZhUHduZ0RQb01ZM3FpQVlmTmllblNMRy1fZXZIV1JUOXcySHZyTWlDRkMyOUpoNWNpVkRMQkc4dVNZNE5CbFYtUXRwVjI3cjY4TF9EcXNGeW9pNkxTUW9idmE4?oc=5",
+      "date": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "title": "Can Europe Regulate China’s E-Commerce Giants Without Closing Its Market? - The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORUhHTnFsZm1Bb0gxMnEwLVRTdk9oajFaM2NjLVhxVHg3VkMwSGlSYWVUTlJ0TWg3alhHRjk2UDk3Qzl6TEFOUG9uazhEZVYySFRqSFk3QnJKazVLOXlZNm1FM2kybVc4VjRBVkg3RkJWaHROU21kYmdfQW5VaWdKVEFIV2YyUDNKUFpaR2tfQ3UwYmN4bHNfbElob0ZGU2d0NEM0a2FKOA?oc=5",
+      "date": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "macro": [
+    {
+      "title": "Our economic outlook for Mexico - Vanguard Research",
+      "source": "墨西哥宏观"
+    },
+    {
+      "title": "Inflation Hits 4.68%, Banxico's 6.25% Rate: The Week in Finance - Mexico Business News",
+      "source": "Banxico利率"
+    },
+    {
+      "title": "Mexico Establishes Tariff Quotas On Imports Of Rice, Pork, And Beef - Legal 500",
+      "source": "墨西哥海关"
+    }
+  ],
+  "competitor": [
+    {
+      "title": "How Temu, Shein, and TikTok Shop Are Rewriting Mexican Retail - Mexico Business News",
+      "source": "Temu墨西哥"
+    },
+    {
+      "title": "Beyond Silos: Omnichannel Integration, Financial Inclusion - Mexico Business News",
+      "source": "速卖通墨西哥"
+    }
+  ],
+  "outlook": [
+    {
+      "title": "Mexican Peso faces a turbulent 2027 as carry trade advantage fades - FXStreet",
+      "source": "汇率展望",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM3J2MUl2anVNak9XaFhhbHMwRkZtZG9oSTdoQ3VnSlNISjl0YjJiY0pZdFlwZ0p0bU9rQlctaGZCenRMSFZ5WGFMN3dvbDhkbGxldmZ0QnY1alp1cjVXUkZlRzVaZW9MYjY2UzFCSG1VVG9oUmRTbXlOZUxXVVdaVVhJMEZYY2hURnJyTWJpdUZobEhQVHJJLUdWNUlOWFpQVUhTT1VFdWNtYU5NWE9SUDcyaE5waGJMcEJSUkRMT1VTd0hGSXZyUlQxSXZEWWRn?oc=5"
+    },
+    {
+      "title": "Banxico Loses Its Biggest Hawk as Credibility Concerns Mount - Bloomberg",
+      "source": "Banxico利率",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM0FEWnh2UFBWTS1HQjVMdDdXcFZGcXNGUmt0M2Fvc24tNDMybDVYTFkzYWZfZ2NzSWUtWlNPSXZ3QWRvWWx4aFlPVUp6TndzZjFkZVdSQ0pNYVNUZHFhVng2WTJiMlBsWTk5ZW1yZldkeFZWd29Ua09LRXpBSHZINEVWY0VjUXpIMGs1M3M4ZWs4Y1Z3MkIzeDBGLUZsOElYYS14WlR0YkFrZlF4NW9zaw?oc=5"
+    },
+    {
+      "title": "How Pemex Manages to Lose Money in Era of Booming Oil Profits - Bloomberg.com",
+      "source": "油价",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT3dBMmRzdG5JNXNOa0VmYjZSYzhIM0c4djJjN1lTeTFVWFdvaVZPcXZyblhTOEZQcFpuNVZBZVFWcVdGVXI0ZTl2azdCcWFzWGFKUTFzb282eWhLQ24wdXlqQkswRlVYRFVLWkZpbnBnRzV1YUNMT1ZtaVFuQUhQTk5WYnU2ZjlVTmkxUGFzWGZ3WkxwSFJrdWRjX1M3a3RWU2VXbXladlV3VUk0R3lwNGtB?oc=5"
+    },
+    {
+      "title": "‘Skinny deals’ are the path forward for the US–Mexico economic relationship - Atlantic Council",
+      "source": "美墨贸易",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT3NIdlZVU3A4QWFlbUpqTXV5M3NGSFcwMHlUM0ZicVlhem1Pa0g0eU1hVnViUkV3S0UxR3RnOHNJRndVMUNaQ1FJUUVUN0ZPQi1WeE9fc3YxZWVRREVNdG5NdEM1eVpQT0xIWXk4c05MbEc0bGd5Z0NsY0lpNjROZ1ByNFhseG5tMUdETGZSZHZLT2RNaWxHT3dqM0FUaDRiUU0zN3pVR2FSSktuWkJ2cGxZN29JNmV6dExDcmJ6VEhVZGRmeE9GLURaZk5fMzZFMHVyOWhRelA0b0JD?oc=5"
+    },
+    {
+      "title": "US dollar forecast: Fed set to deliver a dovish rate hike? - Forex.com",
+      "source": "美元指数",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ2V3MmZ6WmNkTHB2aEt6MU83QTZSWHB5d3pEYmdzeTZsdkxwc0NxdDl6b1RxVm02QVlBVWcyWExBT2ZFRkZCX3F3TG1aUGFheFN4X3dwR3dmOFZjVVg5QnRpWnJXVzFlTHNrdGxSaXlHZUFCWjAwUXpUajVqUlRfdGJPdzBTeEhiNmo0bTJIM0RXYTVfd2w5c1pYQ0E1TkVadVE?oc=5"
+    }
+  ],
+  "source": "fawazahmed0/cdn@latest"
+}

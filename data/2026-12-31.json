@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-31",
+  "time": "09:34",
+  "fx": {
+    "mxn_cny": 0.3363,
+    "mxn_usd": 0.05004,
+    "cny_usd": 0.148784,
+    "source": "open.er-api.com"
+  },
+  "platform": [
+    {
+      "title": "EU Hits AliExpress With Record €550M DSA Fine - SupplyChainBrain",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb0VEWEcta0VFZFEya3UxUnNLcmdabFBuTUxNMzg1YVQwNFEwaXhhbjBoenVfMlVWdGlxQncxSU1RNmpLU1dHVzB6a1kzU1lVZ1JKT1hfY3VfQVJTQ2JvUkFES0dqU1JWdFo2SmxCYm5jUS1mZUFwWXZhUHduZ0RQb01ZM3FpQVlmTmllblNMRy1fZXZIV1JUOXcySHZyTWlDRkMyOUpoNWNpVkRMQkc4dVNZNE5CbFYtUXRwVjI3cjY4TF9EcXNGeW9pNkxTUW9idmE4?oc=5",
+      "date": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "title": "South Korea E-Commerce Rules Force Temu and Shein to Answer for Korean Consumers - Tech Times",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaWxxZHk1cGpuWC1RSnNpd3NiVVpDYU8tTkk0SUNDQ0pnRW5yODBuRXEwSk5kVWNvZldNOE56Q2pPVDMzWE40ekc1aWF2THVSSlN0VGtsbEc0YVU4cDJwSDdOSW1KenJXT2twT3ZUcjZKTDBfZzNCU0cya1UtS040cVNtR1hqbGw0VE9WelcyakItN1RLX0dLUkw3WFF6Rkt5MTNNMzhPZUhscnZLN05RbFJ6eTBQVGhoNk1OZzZERFp4dw?oc=5",
+      "date": "2026-12-31",
+      "type": "news"
+    }
+  ],
+  "macro": [
+    {
+      "title": "Our economic outlook for Mexico - Vanguard Research",
+      "source": "墨西哥宏观"
+    },
+    {
+      "title": "Banxico Holds Key Interest Rate at 6.25% After Surprise Cut - Bloomberg",
+      "source": "Banxico利率"
+    },
+    {
+      "title": "U.S. Enlists Mexico in Trade Enforcement Crackdown - Sandler, Travis &amp; Rosenberg, P.A.",
+      "source": "墨西哥海关"
+    }
+  ],
+  "competitor": [
+    {
+      "title": "How Temu, Shein, and TikTok Shop Are Rewriting Mexican Retail - Mexico Business News",
+      "source": "Temu墨西哥"
+    }
+  ],
+  "outlook": [
+    {
+      "title": "Mexican Peso faces a turbulent 2027 as carry trade advantage fades - FXStreet",
+      "source": "汇率展望",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM3J2MUl2anVNak9XaFhhbHMwRkZtZG9oSTdoQ3VnSlNISjl0YjJiY0pZdFlwZ0p0bU9rQlctaGZCenRMSFZ5WGFMN3dvbDhkbGxldmZ0QnY1alp1cjVXUkZlRzVaZW9MYjY2UzFCSG1VVG9oUmRTbXlOZUxXVVdaVVhJMEZYY2hURnJyTWJpdUZobEhQVHJJLUdWNUlOWFpQVUhTT1VFdWNtYU5NWE9SUDcyaE5waGJMcEJSUkRMT1VTd0hGSXZyUlQxSXZEWWRn?oc=5"
+    },
+    {
+      "title": "USD/MXN Analysis: Banxico's Outlook Keeps Peso Under Pressure - stonex.com",
+      "source": "Banxico利率",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTmNMMk5YbkVzMzdhRjgyTkdaeHlna0N2cWhMSjVteHI5enNZdFBBNWVscVU3YkpmQUZ3YTNKNmVXYTJsMzMxdHpQTG93QUNvSHJIclNLWnpZVnZEYlFNR25MV0MxZG1hd2U3aWRiWDF2aVpXd1VMUHpaRW5sRHg5a0NWcmJKMmtKTEVaWTdsbWtqbVJ1X09NOWNRcDhxWW9YdDhCMWh4ak9PZDMy?oc=5"
+    },
+    {
+      "title": "Non-Renewal Of North American Trade Pact Starts Annual Reviews - Legis1",
+      "source": "美墨贸易",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1nTW16eHVsYWg0a25MdThlcVRHWXhSSVdEeEFIQmE3c0hlSkVtdnJBMEktUFdid2owNk5nZXM4alNXTEUtRUU3eGROVnJXR3Z3MVlQWFJ5clVOOWRQZzJDcXEwa19HeElHSi1qMDBhUGdyLUpSOURoZ3hlbEU?oc=5"
+    },
+    {
+      "title": "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold - stonex.com",
+      "source": "美元指数",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUkw5M0gtZ2N2Q2NrczF0S0xIcW1zbVAzb3RLNURVeVA4WnRlamJTWENlSnlVek4teU4waUFCODA0cWdPVWxhMS10TktlcUZldnVrOUxaUnZsV1phV2owMU1MbklkU0ptRURKc3d3THBSSjliaVB3SW5rVVlod0hHWHNyam5wY0cyNVM1Mk90YzB4STczckJsajhHbkhTaGduZS1ETjhPeXlxYVZpVGNCdHl3MlR2al9WRVVuUjFEYTB3UQ?oc=5"
+    }
+  ],
+  "source": "open.er-api.com"
+}
